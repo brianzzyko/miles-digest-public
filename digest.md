@@ -1,36 +1,12 @@
 ---
 title: "里程文摘"
-date: 2026-11-29T07:07:55+08:00
+date: 2026-11-30T07:07:22+08:00
 description: "最近 7 天的點數與哩程消息"
-from: 2026-11-23
-to: 2026-11-29
+from: 2026-11-24
+to: 2026-11-30
 ---
 
 ## 即將截止
-
-### 萬豪首爾 3 間飯店住宿套餐：JW 親子禮盒、Moxy 啤酒、福朋 Ube 飲品（11/29（日）截止）
-
-10/30
-
-萬豪首爾 3 間飯店推套餐，JW 親子禮盒、Moxy 啤酒、福朋每晚兩杯 Ube 飲品。
-
-來源：[travelideas](https://www.travelideas.tw/2026/10/Marriott-seoul-3-hotel-packages.html)
-
-### Garuda Indonesia 買哩程最高加碼 100%，每哩約 1.075 美分，適合搭自家航班（11/29（日）截止）
-
-11/17
-
-Garuda 買哩程最高加碼 100%，每哩約 1.075 美分，適合兌換自家商務艙。
-
-來源：[omaat](https://onemileatatime.com/deals/buy-garuda-indonesia-miles/)
-
-### Aeroplan 點數 11/30 起恢復 18 個月到期，此前 18 個月無活動的帳戶點數當天到期（11/29（日））
-
-11/25
-
-Aeroplan 11/30 恢復點數到期，18 個月無活動者點數當天到期。
-
-來源：[frequentmiler](https://frequentmiler.com/aeroplan-points-will-expire-again-starting-in-2026/)、[usccg](https://www.uscreditcardguide.com/prevent-aeroplan-from-expiration/)
 
 ### Accor 推出住一晚送 5 至 10 晚快速達標優惠，限 MEA 與 APAC 會員（11/30（一）截止）
 
@@ -62,6 +38,14 @@ Amex MR 轉 Virgin Flying Club 加碼 30%，最低轉 1,000 點，11/30 前有�
 
 來源：[frequentmiler](https://frequentmiler.com/30-percent-transfer-bonus-american-express-membership-rewards-virgin-atlantic/)、[doctorofcredit](https://www.doctorofcredit.com/american-express-transfer-bonus-30-to-virgin-atlantic-8/)
 
+### Lufthansa Miles&More 買哩程組合最高 50% 加碼，限先前未買過哩程的會員（11/30（一）截止）
+
+11/9
+
+Miles&More 哩程組合最高加碼 50%，限未買過哩程的選定會員首購。
+
+來源：[loyaltylobby](https://loyaltylobby.com/2026/11/08/lufthansa-milesmore-buy-miles-bundles-at-50-bonus-until-november-30-2026/?omhide=true)
+
 ### ALL 雅高與越南航空 Lotusmiles 雙向轉點各加碼 30%（11/30（一）截止）
 
 11/10
@@ -78,6 +62,22 @@ IHG Points & Cash 現金部分減價 12%，11/30 前訂、12/14 前入住。
 
 來源：[loyaltylobby](https://loyaltylobby.com/2026/11/15/ihg-12-off-points-cash-sale-for-stays-through-december-14-2026-book-by-november-30/?omhide=true)
 
+### 新航與 Scoot 12 月 Spontaneous Escapes 獎勵機票折扣，新航 7 折、Scoot 85 折（11/30（一）截止）
+
+11/17
+
+新航 12 月 Spontaneous Escapes 7 折、Scoot 85 折，11/30 前開票。
+
+來源：[loyaltylobby](https://loyaltylobby.com/2026/11/16/singapore-airlines-scoot-30-off-spontaneous-escapes-for-travel-december-1-31-2026-book-by-november-30/?omhide=true)、[mainlymiles](https://mainlymiles.com/2026/11/16/singapore-airlines-scoot-spontaneous-escapes-december-2026/)
+
+### Amex Offer：指定 Hyatt 飯店消費 $500 返 $100 延長（11/30（一）截止）
+
+11/18
+
+指定 Hyatt 飯店房費滿 $500 返 $100 的 Amex Offer 延長到 11/30，須先加入優惠並現場付款。
+
+來源：[doctorofcredit](https://www.doctorofcredit.com/amex-offers-select-hyatt-properties-spend-300-get-75-back/)
+
 ### 日航 Black Friday 獎勵機票折扣，美國出發經濟艙 18,900 哩起，含沖繩－台北（11/30（一）截止）
 
 11/19
@@ -87,6 +87,14 @@ IHG Points & Cash 現金部分減價 12%，11/30 前訂、12/14 前入住。
 來源：[loyaltylobby](https://loyaltylobby.com/2026/11/17/jal-mileage-bank-award-discount-promotion-for-travel-november-july-2027-book-november-18-30/?omhide=true)、[upgradedpoints](https://upgradedpoints.com/news/japan-airlines-black-friday-award-sale-2026/)
 
 ## 轉點與促銷
+
+### Chase 旅遊類定向優惠：Emirates 5%、Chase Travel 返 $100、Hyatt 10% 等（11/30（一）截止）
+
+11/30・新
+
+Chase 旅遊定向優惠須先加入卡片，付款期限 11/30 至 12/31 不等。
+
+來源：[awardwallet](https://awardwallet.com/news/chase-ultimate-rewards/chase-offers/)
 
 ### Revolut RevPoints 轉 Avios 加碼 20%，限英國、西班牙、愛爾蘭客戶（11/30（一）截止）
 
@@ -98,11 +106,11 @@ Revolut RevPoints 轉 Avios 加碼 20%，限英國、愛爾蘭、西班牙居民
 
 ### frequentmiler：Hilton 分時度假方案列出四地住宿清單，含 Orlando 五間度假村（11/30（一）截止）
 
-11/23 後續、11/24 後續
+11/24 後續
 
 Hilton 分時度假四地飯店名單，入住前 7 天內取消或未到扣一晚牌價。
 
-來源：[frequentmiler](https://frequentmiler.com/hilton-timeshare-offer-125k-points-3-nights-starting-at-199/)、[travelonpoints](https://travel-on-points.com/new-125k-hilton-timeshare-offer/)
+來源：[frequentmiler](https://frequentmiler.com/hilton-timeshare-offer-125k-points-3-nights-starting-at-199/)
 
 ### ALL Accor 指定計畫轉點 ALL 享 40% 加碼（12/1（二）截止）
 
@@ -202,7 +210,7 @@ ALL Signature 黑五新會員首期最高 6 折，年繳 Absolute 買點約省 3
 
 ### British Airways Club 買 Avios 7 折補充：歐元與英鎊帳戶報價，購後 14 天內未使用可退款（12/8（二）截止）
 
-11/28 首報、11/29 後續・新
+11/28 首報、11/29 後續
 
 英航 Avios 7 折補充歐元、英鎊報價，購後 14 天內未使用可退款。
 
@@ -239,22 +247,6 @@ IHG 買點最高加碼 100%，活動期間年度上限升至 30 萬點。
 Marriott 與 Emirates 活動住 1 晚即算 1 次，可併用其他促銷。
 
 來源：[travelideas](https://www.travelideas.tw/2026/11/Marriott-Emirates-Skywards-10000-Points.html)
-
-### loyaltylobby：美國 Amex MR 轉 LifeMiles 加碼 10%，條款確認時限與資格（12/17（四）截止）
-
-11/23 後續
-
-美國 Amex MR 轉 LifeMiles 加碼 10%，台北 12/17 14:59 截止。
-
-來源：[loyaltylobby](https://loyaltylobby.com/2026/11/22/american-express-mr-us-to-avianca-lifemiles-10-points-to-miles-conversion-bonus-november-16-december-16-2026/?omhide=true)
-
-### ALL Accor 預告住宿送 5,000 點，限選定會員，無最低住宿晚數（12/20（日）截止）
-
-11/23
-
-ALL Accor 預告 12/6 至 12/20 訂房、住宿至 2027/1/22 送 5,000 點，限選定會員。
-
-來源：[loyaltylobby](https://loyaltylobby.com/2026/11/22/preview-all-accor-5000-bonus-points-for-a-stay-december-6-january-22-2027-nook-december-6-20/?omhide=true)
 
 ### Hilton Honors App 跳轉 DiDi Japan 叫計程車，日本 38 間希爾頓往返 8 折（12/31（四）截止）
 
@@ -298,6 +290,14 @@ Capital One Venture 75,000 哩加 $300 住宿抵用開卡禮即將結束。
 
 ## 計畫與卡片變動
 
+### Aeroplan 點數到期改為 36 個月無活動，2029 年 11 月前無人到期
+
+11/25 首報、11/30 後續・新
+
+Aeroplan 改為 36 個月無活動才到期，2029 年 11 月底前無人到期。
+
+來源：[frequentmiler](https://frequentmiler.com/aeroplan-improving-points-expiration-policy-36-months-extensions-reinstatements-and-more/)、[loyaltylobby](https://loyaltylobby.com/2026/11/29/air-canada-aeroplan-inactivity-policy-switches-from-18-to-36-months-miles-wont-expire-for-3-years/?omhide=true)、[vftw](https://viewfromthewing.com/air-canada-aeroplan-doubles-its-points-expiration-window-no-one-loses-points-to-inactivity-before-late-2029/)、[usccg](https://www.uscreditcardguide.com/prevent-aeroplan-from-expiration/)、[travelonpoints](https://travel-on-points.com/aeroplan-points-expiration-policy/)、[princeoftravel](https://princeoftravel.com/news/aeroplan-points-expiry-36-months/)、[frequentmiler](https://frequentmiler.com/aeroplan-points-will-expire-again-starting-in-2026/)
+
 ### Marriott Bonvoy 軟著陸官網說明：降級年 3 月初按新等級計入年數，跨降級日入住權益分看入住與入帳時等級
 
 11/26 首報、11/28 後續
@@ -337,14 +337,6 @@ ChatGPT Business 可只買 1 席位，$25 月費由 Amex 商務白金與金卡�
 Hyatt 2027 年 60、100 晚里程碑可改選兩張 Cat 1 至 4 免費住宿。
 
 來源：[tlfl](https://www.turningleftforless.com/news-offers-big-hyatt-rewards-changes-marriott-cyber-week-sale-a-revpoints-to-avios-bonus/)
-
-### Langham 拆解 Brilliant by Langham，賺點與兌換即將停止，改以年度消費定等級（2028/1/11（二）截止）
-
-11/23
-
-Brilliant by Langham 2027/1/12 停止賺點，改以年度消費定等級。
-
-來源：[awardwallet](https://awardwallet.com/news/brilliant-by-langham-program-overhaul/)
 
 ## 獎位與航線
 
@@ -411,14 +403,6 @@ Delta 12/2 在西雅圖辦亞洲主題活動，外界預期宣布西雅圖直飛
 東京柏悅 2027 年 1、2 月與 8 月獎位多，每晚 35K 點起。
 
 來源：[upgradedpoints](https://upgradedpoints.com/news/award-alert-park-hyatt-tokyo/)
-
-### 英航與 Iberia Avios 獎位盤點：倫敦飛新加坡、東京最多 6 個獎位
-
-11/23
-
-英航倫敦飛新加坡、東京部分日期最多 6 個 Avios 獎位。
-
-來源：[tlfl](https://www.turningleftforless.com/british-airways-and-iberia-avios-availability/)
 
 ## 航訊
 
@@ -544,9 +528,17 @@ BR118/117 每日班次，2027/5/21 至 6/1 由 A321 換為 787，座位由 184 �
 
 ## 卡片速覽
 
+### Citi Strata Premier vs. Capital One Venture
+
+11/30・新
+
+兩卡年費皆 $95。Citi Strata Premier 開戶後 3 個月內消費 $4,000 送 6 萬點；Capital One Venture 同門檻送 7.5 萬哩加限時 $300 Capital One Travel 住宿抵用，作者認為 Venture 開卡禮較值錢，兩卡皆無海外交易手續費。
+
+來源：[upgradedpoints](https://upgradedpoints.com/news/citi-strata-premier-capital-one-venture-offer/)
+
 ### Ink Business Preferred
 
-11/29・新
+11/29
 
 年費 $95 首年不免。開卡禮 10 萬點，須 3 個月內消費 $8,000，曾持有此卡者可能拿不到。旅遊、運費、網路有線電視與電話、社群網站與搜尋引擎廣告 3 倍點，每週年合計前 $150,000 適用，超過部分與其他消費 1 倍，無海外交易手續費。自 10/1 起轉 Hyatt 為 4:3，持 Sapphire Reserve 者可先把點數併入該帳戶，再以 1:1 轉出。作者認為開卡禮值得拿，是否續卡取決於消費類別或用來整合免年費 Ink 卡的點數。
 
@@ -554,7 +546,7 @@ BR118/117 每日班次，2027/5/21 至 6/1 由 A321 換為 787，座位由 184 �
 
 ### Capital One Venture X Business
 
-11/29・新
+11/29
 
 年費 $395。開卡禮最高 30 萬哩加 $1,000 Capital One Business Travel 抵用金：開戶後 4 個月內消費 $40,000 得 15 萬哩，同樣 4 個月內累計消費 $120,000 再得 15 萬哩加抵用金，抵用金限首個持卡年度使用。透過 Capital One Business Travel 訂飯店、租車每美元 10 哩，訂機票、度假屋每美元 5 哩，其餘消費一律 2 倍哩數，每年有 $300 Capital One Business Travel 抵用金與 1 萬哩週年禮。作者認為值得年費。
 
@@ -672,25 +664,17 @@ Venture Business 年費 $95，開卡禮 10 萬哩（前三個月消費 $10,000�
 
 來源：[omaat](https://onemileatatime.com/reviews/credit-cards/chase/southwest-airlines-plus-card/)
 
-### Citi AAdvantage Globe Card
-
-11/23
-
-年費 $350，首年不免；目前開卡禮 6 萬 AAdvantage 里程（前三個月消費 $4,000），過去 48 個月內領過 Globe 開卡禮者不適用，由其他已領獎的 Citi 卡轉成 Globe 也有限制；無海外交易手續費。作者看重 Flight Streak 每年最多加 15,000 Loyalty Points，限主卡人持卡後搭乘的合資格 American 航段，獎勵機票不算；飛滿 12 段合資格航段且想衝 American 會籍者值得加辦。
-
-來源：[vftw](https://viewfromthewing.com/citi-aadvantage-globe-card-review/)
-
 ## 評測與遊記
 
 ### Tempo by Hilton New York Times Square 住宿評測：高樓層安靜好睡，早餐是弱項
 
-11/29・新
+11/29
 
 來源：[hfp](https://www.headforpoints.com/2026/11/28/review-tempo-by-hilton-new-york-hotel/)
 
 ### Soori Penang 馬來西亞檳城喬治市：宗祠園區內的精品飯店，可用 Leaders Club 點數訂房
 
-11/29・新
+11/29
 
 來源：[tpg](https://thepointsguy.com/hotel/reviews/soori-penang/)
 
@@ -759,15 +743,3 @@ Venture Business 年費 $95，開卡禮 10 萬哩（前三個月消費 $10,000�
 11/24
 
 來源：[tpg](https://thepointsguy.com/hotel/palisociety-hotels/)
-
-### Secrets Playa Blanca Costa Mujeres（Hyatt Inclusive，坎昆北邊 Costa Mujeres）Preferred Oceanfront King 住宿評測
-
-11/23
-
-來源：[lalf](https://liveandletsfly.com/review-secrets-playa-blanca-costa-mujeres-hyatt-inclusive/)
-
-### 2026 年 5 月 阿姆斯特丹 Andaz Amsterdam Prinsengracht 運河景房入住評測
-
-11/23
-
-來源：[pointstalent](https://www.pointstalent.com/2026/11/21/andaz-amsterdam-prinsengracht-review.html)
