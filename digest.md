@@ -1,28 +1,12 @@
 ---
 title: "里程文摘"
-date: 2026-12-03T07:18:45+08:00
+date: 2026-12-03T14:30:34+08:00
 description: "Hilton Honors 第六檔買點最高加碼 120%，每年購買上限提高至最多 300,000 點；Marriott 第五檔買點最高加碼 45%，年度購買上限提高到 200,000 點"
 from: 2026-11-27
 to: 2026-12-03
 ---
 
 ## 即將截止
-
-### Chase UR 轉 IHG One Rewards 加碼 80%，1:1.8，多站認為不划算（12/3（四）截止）
-
-11/2
-
-Chase 轉 IHG 加碼 80%（1:1.8），多站建議先算過，常不如買點或走 Chase Travel。
-
-來源：[doctorofcredit](https://www.doctorofcredit.com/chase-ultimate-rewards-80-transfer-bonus-to-ihg-11-8-5/)、[omaat](https://onemileatatime.com/deals/chase-ihg-transfer-bonus/)
-
-### Chase UR 轉 Wyndham Rewards 加碼 30%，多數情況不值得轉（12/3（四）截止）
-
-11/2
-
-Chase UR 轉 Wyndham 加碼 30%，比率 1:1.3，12 月 3 日截止，有需求才值得轉。
-
-來源：[doctorofcredit](https://www.doctorofcredit.com/chase-ultimate-rewards-30-transfer-bonus-to-wyndham-11-3-2/)、[awardwallet](https://awardwallet.com/news/chase-ultimate-rewards/wyndham-transfer-bonus/)
 
 ### IHG Global Cyber Sale 預告，訂房最高 7 折，須提前 4 天預訂（12/3（四）截止）
 
@@ -63,6 +47,22 @@ AAdvantage 黑五買哩程最高 5 折，買滿 50 萬哩約每哩 1.88 美分�
 香港喜來登輸入 S2449 訂房，依房型每晚加送 2,000 至 10,000 點，12/4 前預訂。
 
 來源：[travelideas](https://www.travelideas.tw/2026/10/Marriott-hkgsi-10000-bonus-points-per-night.html)
+
+### Chase UR 轉 IHG One Rewards 加碼 80%，1:1.8，多站認為不划算（12/4（五）截止）
+
+11/2
+
+Chase 轉 IHG 加碼 80%（1:1.8），多站建議先算過，常不如買點或走 Chase Travel。
+
+來源：[doctorofcredit](https://www.doctorofcredit.com/chase-ultimate-rewards-80-transfer-bonus-to-ihg-11-8-5/)、[omaat](https://onemileatatime.com/deals/chase-ihg-transfer-bonus/)
+
+### Chase UR 轉 Wyndham Rewards 加碼 30%，多數情況不值得轉（12/4（五）截止）
+
+11/2
+
+Chase UR 轉 Wyndham 加碼 30%，比率 1:1.3，12 月 3 日截止，有需求才值得轉。
+
+來源：[doctorofcredit](https://www.doctorofcredit.com/chase-ultimate-rewards-30-transfer-bonus-to-wyndham-11-3-2/)、[awardwallet](https://awardwallet.com/news/chase-ultimate-rewards/wyndham-transfer-bonus/)
 
 ### Avios Hotels 12/14 起降為每英鎊 5 Avios，國泰英國出發機票最多折 £100（12/4（五）截止）
 
