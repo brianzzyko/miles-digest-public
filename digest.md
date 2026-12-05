@@ -1,6 +1,6 @@
 ---
 title: "里程文摘"
-date: 2026-12-05T14:33:03+08:00
+date: 2026-12-05T15:00:34+08:00
 description: "United 單程 Saver 商務艙獎勵票往返美國本土與歐洲、中東、北非由 80,000 漲至 85,000 哩；Hyatt Homes & Hideaways 度假屋入住享雙倍積分，免註冊，每 1 美元核心租金 10 點"
 from: 2026-11-29
 to: 2026-12-05
@@ -114,7 +114,7 @@ Hyatt 度假屋至 2027/3/31 入住雙倍點數，每美元 10 點。
 
 來源：[travelideas](https://www.travelideas.tw/2026/12/Hyatt-Homes-and-Hideaways-2x-points.html)
 
-### ALL Accor 與泰航 ROP 聯名，開啟自動轉分連住 2 晚賺 2 倍積分（2027/3/31（三）截止）
+### ALL Accor 與泰航 ROP 聯名，開啟自動轉分連住 2 晚賺 2 倍積分（2027/1/13（三）截止）
 
 12/5・新
 
