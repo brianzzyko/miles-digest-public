@@ -1,6 +1,6 @@
 ---
 title: "里程文摘"
-date: 2026-12-05T07:13:42+08:00
+date: 2026-12-05T14:27:12+08:00
 description: "United 單程 Saver 商務艙獎勵票往返美國本土與歐洲、中東、北非由 80,000 漲至 85,000 哩；Hyatt Homes & Hideaways 度假屋入住享雙倍積分，免註冊，每 1 美元核心租金 10 點"
 from: 2026-11-29
 to: 2026-12-05
@@ -23,14 +23,6 @@ IHG Garner 飯店住宿享三倍點數，需先登記，可疊加全球雙倍或
 Hyatt 轉 Aeroplan 加碼 20%，2:1 轉換加碼後仍不划算，11/18 至 12/6。
 
 來源：[loyaltylobby](https://loyaltylobby.com/2026/11/20/world-of-hyatt-to-air-canada-aeroplan-20-points-to-miles-conversion-bonus-november-18-december-6-2026/?omhide=true)
-
-### British Airways Club 買 Avios 7 折，單筆至少 2,000 點（12/7（一）截止）
-
-11/28
-
-British Airways Club 買 Avios 7 折，最佳費率約每點 1.61 美分。
-
-來源：[princeoftravel](https://princeoftravel.com/deals/buy-british-airways-avios/)
 
 ### 華航、長榮、星宇台灣出發燃油附加費調降，短程 32.5、長程 84.5 美元（12/7（一）生效）
 
@@ -63,6 +55,14 @@ Hyatt Privé 促銷亞太飯店須經旅行顧問聯繫客服或飯店訂房，�
 IHG 定向 Iberostar 連住 4 晚最多 50,000 點，期限依邀請信起算。
 
 來源：[loyaltylobby](https://loyaltylobby.com/2026/11/09/ihg-one-rewards-50000-bonus-points-for-iberostar-stay-by-august-8-2027-book-by-december-8/?omhide=true)
+
+### British Airways Club 買 Avios 7 折，單筆至少 2,000 點（12/8（二）截止）
+
+11/28
+
+British Airways Club 買 Avios 7 折，最佳費率約每點 1.61 美分。
+
+來源：[princeoftravel](https://princeoftravel.com/deals/buy-british-airways-avios/)
 
 ### Marriott 第五檔買點最高加碼 45%，年度購買上限提高到 200,000 點（12/8（二）截止）
 
