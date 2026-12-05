@@ -1,28 +1,12 @@
 ---
 title: "里程文摘"
-date: 2026-12-05T14:27:12+08:00
+date: 2026-12-05T14:33:03+08:00
 description: "United 單程 Saver 商務艙獎勵票往返美國本土與歐洲、中東、北非由 80,000 漲至 85,000 哩；Hyatt Homes & Hideaways 度假屋入住享雙倍積分，免註冊，每 1 美元核心租金 10 點"
 from: 2026-11-29
 to: 2026-12-05
 ---
 
 ## 即將截止
-
-### IHG One Rewards Garner 飯店住宿 3 倍點數，須登記（12/6（日）截止）
-
-10/19
-
-IHG Garner 飯店住宿享三倍點數，需先登記，可疊加全球雙倍或三倍活動，12 月 6 日截止。
-
-來源：[loyaltylobby](https://loyaltylobby.com/2026/10/18/ihg-one-rewards-garner-hotels-3x-points-october-6-december-6-2026/?omhide=true)
-
-### World of Hyatt 轉 Air Canada Aeroplan 加碼 20%，轉點比率仍為 2:1（12/6（日）截止）
-
-11/21
-
-Hyatt 轉 Aeroplan 加碼 20%，2:1 轉換加碼後仍不划算，11/18 至 12/6。
-
-來源：[loyaltylobby](https://loyaltylobby.com/2026/11/20/world-of-hyatt-to-air-canada-aeroplan-20-points-to-miles-conversion-bonus-november-18-december-6-2026/?omhide=true)
 
 ### 華航、長榮、星宇台灣出發燃油附加費調降，短程 32.5、長程 84.5 美元（12/7（一）生效）
 
@@ -79,6 +63,22 @@ Marriott 買點最高加碼 45%，約 0.86 美分一點，年度上限提高到 
 BA 買 Avios 7 折，最低每點 1.61 美分，轉 Qatar 或 Finnair 須帳戶滿 30 天。
 
 來源：[loyaltylobby](https://loyaltylobby.com/2026/12/02/british-airways-buy-avios-with-30-cyber-discount-through-december-7-2026/?omhide=true)、[mainlymiles](https://mainlymiles.com/2026/12/02/british-airways-offering-30-off-avios-purchases/)
+
+### World of Hyatt 轉 Air Canada Aeroplan 加碼 20%，轉點比率仍為 2:1（12/16（三）截止）
+
+11/21
+
+Hyatt 轉 Aeroplan 加碼 20%，2:1 轉換加碼後仍不划算，11/18 至 12/6。
+
+來源：[loyaltylobby](https://loyaltylobby.com/2026/11/20/world-of-hyatt-to-air-canada-aeroplan-20-points-to-miles-conversion-bonus-november-18-december-6-2026/?omhide=true)
+
+### IHG One Rewards Garner 飯店住宿 3 倍點數，須登記（12/31（四）截止）
+
+10/19
+
+IHG Garner 飯店住宿享三倍點數，需先登記，可疊加全球雙倍或三倍活動，12 月 6 日截止。
+
+來源：[loyaltylobby](https://loyaltylobby.com/2026/10/18/ihg-one-rewards-garner-hotels-3x-points-october-6-december-6-2026/?omhide=true)
 
 ## 轉點與促銷
 
