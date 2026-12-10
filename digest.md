@@ -1,6 +1,6 @@
 ---
 title: "里程文摘"
-date: 2026-12-10T07:14:09+08:00
+date: 2026-12-10T13:25:04+08:00
 description: "卡達航空買 Avios 加碼 50%，帳號最佳級距每哩約 1.53 美分；IHG One Rewards 2027 Q1 雙倍點數開放登錄，第二次合資格住宿起算"
 from: 2026-12-04
 to: 2026-12-10
@@ -39,14 +39,6 @@ Emirates 買哩程最高加碼 50%，買滿 10 萬哩每哩約 2 美分。
 Amex MR 轉 Marriott 加碼 35%，單筆上限 99.9 萬點，加碼不計等級資格。
 
 來源：[loyaltylobby](https://loyaltylobby.com/2026/10/25/amex-membership-rewards-us-to-marriott-bonvoy-conversion-bonus-until-december-10-2026/?omhide=true)、[doctorofcredit](https://www.doctorofcredit.com/american-express-transfer-bonus-35-to-marriott-11-35-2/)
-
-### 雅高 Stay for More 擴及歐洲、美洲，最高 65 折並可登記 3 倍積分（12/11（五）截止）
-
-10/22
-
-雅高第二組歐美、Hoxton、21c 11/13 開訂，最高 65 折，3 倍積分須先登記再訂房。
-
-來源：[travelideas](https://www.travelideas.tw/2026/10/Accor-sale-up-to-35-off-3x-reward-points.html)
 
 ### Air Canada Aeroplan 黑五買點加碼，最高 100%，依帳號而異（12/11（五）截止）
 
@@ -502,7 +494,7 @@ loyaltylobby 作者以 60,535 哩換到首爾飛德國漢莎商務艙。
 
 來源：[aeroroutes](https://www.aeroroutes.com/eng/261207-cxns27pvg)
 
-### Aeroplan 優惠碼 DEC2026：酒店與租車 50,000 點以上各折 10,000 點（12/18（五）截止）
+### Aeroplan 優惠碼 DEC2026：酒店與租車 50,000 點以上各折 10,000 點（12/19（六）截止）
 
 12/8
 
