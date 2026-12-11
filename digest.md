@@ -1,60 +1,12 @@
 ---
 title: "里程文摘"
-date: 2026-12-11T07:17:55+08:00
-description: "World of Hyatt 與 Etihad Guest 擴大合作：菁英雙重累積、Etihad 里程可轉 Hyatt 點數，2027 年開放會籍挑戰"
-from: 2026-12-05
-to: 2026-12-11
+date: 2026-12-12T07:15:00+08:00
+description: "Chase Sapphire Reserve Business 200k 開卡禮回歸，年費 $795；新航 2027/12/1 至 2028/1/31 A380 重返新加坡－香港，Suites Saver 單程 47,500 哩"
+from: 2026-12-06
+to: 2026-12-12
 ---
 
 ## 即將截止
-
-### 雅高 ALL Accor Year End Sale 開跑，亞太中東非洲酒店最高 8 折（12/11（五）截止）
-
-10/16
-
-雅高 Year End Sale 即 Stay for More，入住 10/17 至 2027/4/19，12/11 前訂，Sofitel 多不參加。
-
-來源：[loyaltylobby](https://loyaltylobby.com/2026/10/15/all-accor-year-end-sale-for-stays-in-asia-pacific-middle-east-africa-october-17-april-19-2027-book-by-december-11/?omhide=true)
-
-### Amex MR 美國帳戶轉 Marriott Bonvoy 加碼 35%，上限 99.9 萬點（12/11（五）截止）
-
-10/22
-
-Amex MR 轉 Marriott 加碼 35%，單筆上限 99.9 萬點，加碼不計等級資格。
-
-來源：[loyaltylobby](https://loyaltylobby.com/2026/10/25/amex-membership-rewards-us-to-marriott-bonvoy-conversion-bonus-until-december-10-2026/?omhide=true)、[doctorofcredit](https://www.doctorofcredit.com/american-express-transfer-bonus-35-to-marriott-11-35-2/)
-
-### Air Canada Aeroplan 黑五買哩程加碼，最高 100%，依帳號而異（12/11（五）截止）
-
-11/20
-
-Aeroplan 黑五買哩神秘加碼，條款階梯最高 100%，至 12/10 太平洋時間。
-
-來源：[loyaltylobby](https://loyaltylobby.com/2026/11/19/air-canada-buy-aeroplan-miles-up-to-100-or-higher-myster-bonus-sale-november-19-december-10-2026/?omhide=true)、[mainlymiles](https://mainlymiles.com/2026/11/24/buy-aeroplan-points-with-up-to-100-bonus/)
-
-### ALL Accor 澳洲公寓與別墅長住優惠，15% 折扣加會員 5%，最高約 8 折（12/11（五）截止）
-
-11/20
-
-ALL Accor 澳洲公寓別墅長住最高約 8 折，12/11 前訂房，2027/4/19 前入住。
-
-來源：[travelideas](https://www.travelideas.tw/2026/11/Accor-Australia-Extended-Stay-20Off.html)
-
-### ALL Accor 黑五 8 家航空與機場夥伴轉點加碼最高 40%，卡達航空再加 10%（12/11（五）截止）
-
-12/1
-
-ALL Accor 8 家航空與機場夥伴轉點加碼 40%，travelideas 寫至 12/11。
-
-來源：[travelideas](https://www.travelideas.tw/2026/11/Accor-Black-Friday-Airline-Points-40-Bonus.html)
-
-### 卡達航空買 Avios 加碼 50%，帳號最佳級距每哩約 1.53 美分（12/11（五）截止）
-
-12/10
-
-卡達航空買 Avios 加碼 50%，最佳級距每哩約 1.53 美分，年度上限含已購量。
-
-來源：[mainlymiles](https://mainlymiles.com/2026/12/09/buy-qatar-airways-avios-with-a-50-bonus/)
 
 ### IHG 第 11 檔買點加碼最高 100%，年度購買上限提高到 300,000 點（12/12（六）截止）
 
@@ -72,7 +24,7 @@ Virgin Atlantic Amex Offer 消費滿 $2,500 美元返 $200 美元，限美國出
 
 來源：[frequentmiler](https://frequentmiler.com/get-200-back-on-virgin-atlantic-flights-with-new-amex-offer/)、[doctorofcredit](https://www.doctorofcredit.com/amex-offers-virgin-atlantic-spend-2000-get-300-statement-credit/)
 
-### ALL Accor 亞太、中東、非洲飯店住宿與餐飲雙倍點數，須先登錄（12/13（日）截止）
+### ALL Accor 亞太、中東、非洲住宿與餐飲雙倍點數，須先登錄（12/13（日）截止）
 
 11/1
 
@@ -88,19 +40,83 @@ Amex MR 轉 ALL Accor 加碼：香港、加拿大 30%，英國 40%，至 12/13�
 
 來源：[travelideas](https://www.travelideas.tw/2026/11/amex-mr-to-all-accor-30-bonus.html)、[princeoftravel](https://princeoftravel.com/deals/amex-mr-accor-transfer-bonus/)
 
-## 轉點與促銷
+### Accor ALL 連結卡達航空 Privilege Club 帳戶，入住一晚送 1,000 點（12/14（一）截止）
 
-### Marriott 第五檔買點 45% 加碼延長，截止由 12/7 延至 12/14（12/15（二）截止）
+12/2
 
-12/11 後續・新
+12/14 前連結 ALL 與 Privilege Club，2027/2/1 前入住一晚可得 1,000 點。
+
+來源：[travelideas](https://www.travelideas.tw/2026/05/Accor-Qatar-Airways-Privilege-Club--account-linking-1000-points-bonus.html)
+
+### 卡達航空第五批 Privilege Deals：多個城市 Avios 獎勵票 75 折，旅行期間延至 2027/1/31（12/14（一）截止）
+
+12/7
+
+卡達航空 Privilege Deals 指定城市獎勵票 75 折，旅行至 2027/1/31。
+
+來源：[loyaltylobby](https://loyaltylobby.com/2026/12/06/qatar-airways-privilege-deals-discounted-awards-for-travel-december-5-january-31-2027-book-by-december-14/?omhide=true)、[mainlymiles](https://mainlymiles.com/2026/12/07/qatar-airways-privilege-deals-for-december-and-january/)
+
+### 五家航空購物入口安裝瀏覽器擴充並消費 $25，可得 1,000 至 1,500 哩（12/14（一）截止）
+
+12/9
+
+五家航空購物入口裝擴充並消費 $25，送 1,000 至 1,500 哩，12/14 止。
+
+來源：[doctorofcredit](https://www.doctorofcredit.com/airline-shopping-portals-install-browser-extension-spend-25-to-earn-1000-1500-bonus-miles-united-american-delta-southwest-atmos/)
+
+### 美國定向 Amex Offer：法航/荷航官網直訂消費滿 $1,500 返 $150（12/15（二）截止）
+
+11/4
+
+法航/荷航美國官網直訂滿 $1,500 美元返 $150 美元，限美國出發、定向優惠。
+
+來源：[frequentmiler](https://frequentmiler.com/air-france-klm-amex-offer-spend-1500-get-150-back/)
+
+### Marriott 第五檔買點最高加碼 45%，年度購買上限 200,000 點（12/15（二）截止）
+
+12/11
 
 Marriott 第五檔買點 45% 加碼延長至美東 12/14，台北 12/15 中午截止。
 
 來源：[loyaltylobby](https://loyaltylobby.com/2026/12/10/extended-marriott-buy-points-45-bonus-increased-limit-december-14-2026/?omhide=true)
 
+## 轉點與促銷
+
+### Chase Sapphire Reserve Business 200k 開卡禮回歸，年費 $795
+
+12/12・新
+
+Sapphire Reserve Business 開卡禮回到 200k，年費 $795，首年值得申請。
+
+來源：[doctorofcredit](https://www.doctorofcredit.com/chase-sapphire-reserve-business-200k-point-sign-up-bonus-795-annual-fee/)
+
+### 希爾頓亞太大促日本酒店 12/4 起取消連住 2 晚限制，單晚入住會員 75 折（2027/1/12（二）截止）
+
+12/12 後續・新
+
+希爾頓亞太大促日本酒店 12/4 起單晚可訂，會員 75 折，訂房至 2027/1/12。
+
+來源：[travelideas](https://www.travelideas.tw/2026/12/Hilton-sale-apac-japan-no-2-night-minimum-25-off.html)
+
+### 萬豪歐非中東冬季大促 S2449 補充四階梯點數與 850 間酒店、住宿期間（2027/2/28（日）截止）
+
+12/9 首報、12/12 後續・新
+
+萬豪歐非中東須用 S2449 訂房，每次住宿加贈 1,000 至 10,000 點。
+
+來源：[travelideas](https://www.travelideas.tw/2026/12/marriott-10000-bonus-points-emea.html)、[upgradedpoints](https://upgradedpoints.com/news/marriott-bonvoy-promo/)
+
+### 華航 67 週年慶：台灣出發全航線 88 折，每日 10:00 開賣限定航線（12/18（五）截止）
+
+12/12・新
+
+華航 67 週年慶台灣出發 88 折，每日 10:00 開賣華夏會員限定特價。
+
+來源：[travelideas](https://www.travelideas.tw/2026/12/China-Airlines-67th-Anniversary-Party-No67-Flight-Sale.html)
+
 ### Marriott 新一輪綁定 Uber 帳號活動，綁定可得 1,000 點（2027/1/1（五）截止）
 
-12/11 後續・新
+12/11 後續
 
 Marriott 綁定 Uber 帳號得 1,000 點，12/31 前完成，另可抽 300 萬點。
 
@@ -108,7 +124,7 @@ Marriott 綁定 Uber 帳號得 1,000 點，12/31 前完成，另可抽 300 萬�
 
 ### Bilt 新增 Lufthansa Miles & More 為 1:1 轉點夥伴，並加入 Hertz、Sixt 直接訂車
 
-12/11・新
+12/11
 
 Bilt 新增 Miles & More 1:1 轉點，並推出 Hertz、Sixt 直接訂車。
 
@@ -116,7 +132,7 @@ Bilt 新增 Miles & More 1:1 轉點，並推出 Hertz、Sixt 直接訂車。
 
 ### ALL Accor Ennismore 品牌住宿加碼，243 間參與酒店，活動參考代碼 021634（12/27（日）截止）
 
-12/9 首報、12/11 後續・新
+12/9 首報、12/11 後續
 
 Ennismore 加碼共 243 間酒店參與，代碼 021634，點數分兩筆入帳。
 
@@ -124,7 +140,7 @@ Ennismore 加碼共 243 間酒店參與，代碼 021634，點數分兩筆入帳�
 
 ### Amex Offer：Delta SkyMiles 轉給他人帳號的手續費最多抵 $330，單筆轉 30,000 哩可全抵（12/31（四）截止）
 
-12/11・新
+12/11
 
 Amex Offer 抵 Delta 轉哩手續費最多 $330，單筆 30,000 哩可全抵。
 
@@ -132,11 +148,11 @@ Amex Offer 抵 Delta 轉哩手續費最多 $330，單筆 30,000 哩可全抵。
 
 ### IHG 旗下 Iberostar Beachfront Resorts 最高 45% 折扣，upgradedpoints 寫入住可至 2028/10/31（12/15（二）截止）
 
-12/5 後續、12/11 後續・新
+12/11 後續
 
 Iberostar 最高 45% 折扣 12/15 前訂，UP 寫入住至 2028/10/31，與前報不同。
 
-來源：[upgradedpoints](https://upgradedpoints.com/news/iberostar-beachfront-resorts-flash-sale/)、[loyaltylobby](https://loyaltylobby.com/2026/12/04/extended-ihg-25-to-30-off-cyber-sale-for-stays-november-21-april-30-2027-book-by-december-15-europe-excluded/?omhide=true)
+來源：[upgradedpoints](https://upgradedpoints.com/news/iberostar-beachfront-resorts-flash-sale/)
 
 ### IHG One Rewards 2027 Q1 雙倍點數開放登錄，第二次合資格住宿起算（2027/3/31（三）截止）
 
@@ -234,14 +250,6 @@ Hyatt 新開幕酒店雙倍點數 12 月名單共 77 間，加碼最多計三間
 
 來源：[travelideas](https://www.travelideas.tw/2026/12/Accor-Meeting-Planner-2X-Points.html)
 
-### 五家航空購物入口安裝瀏覽器擴充並消費 $25，可得 1,000 至 1,500 哩（12/14（一）截止）
-
-12/9
-
-五家航空購物入口裝擴充並消費 $25，送 1,000 至 1,500 哩，12/14 止。
-
-來源：[doctorofcredit](https://www.doctorofcredit.com/airline-shopping-portals-install-browser-extension-spend-25-to-earn-1000-1500-bonus-miles-united-american-delta-southwest-atmos/)
-
 ### HeyMax 轉 Shangri-La Circle 無上限加碼 50%，約每 Max Mile 2.59 新加坡分（12/16（三）截止）
 
 12/9
@@ -266,21 +274,13 @@ Amtrak 買點最高加碼 45%，約每點 2.6 美分，過去曾低至 2.51 美�
 
 來源：[awardwallet](https://awardwallet.com/travel/buy-amtrak-points/)
 
-### 萬豪歐非中東 2 晚以上每次住宿最高加送 10,000 點，另有多檔住宿加碼（12/21（一）截止）
-
-12/9
-
-萬豪歐非中東住 2 晚以上每次最高加送 10,000 點，另有多檔加碼。
-
-來源：[upgradedpoints](https://upgradedpoints.com/news/marriott-bonvoy-promo/)
-
 ### Hyatt Homes & Hideaways 雙倍點數，loyaltylobby 質疑平台值不值得訂（2027/3/31（三）截止）
 
-12/5 首報、12/8 後續
+12/8 後續
 
 Hyatt 度假屋雙倍點數只加碼 Bonus Points，作者建議先比價。
 
-來源：[loyaltylobby](https://loyaltylobby.com/2026/12/07/world-of-hyatt-double-points-for-homes-hideaways-stays-december-2-march-31-2027/?omhide=true)、[omaat](https://onemileatatime.com/deals/homes-hideaways-world-of-hyatt-promotion/)、[travelonpoints](https://travel-on-points.com/hyatt-homes-hideaways-promo/)、[upgradedpoints](https://upgradedpoints.com/news/homes-hideaways-hyatt-promo/)、[travelideas](https://www.travelideas.tw/2026/12/Hyatt-Homes-and-Hideaways-2x-points.html)
+來源：[loyaltylobby](https://loyaltylobby.com/2026/12/07/world-of-hyatt-double-points-for-homes-hideaways-stays-december-2-march-31-2027/?omhide=true)、[omaat](https://onemileatatime.com/deals/homes-hideaways-world-of-hyatt-promotion/)、[travelonpoints](https://travel-on-points.com/hyatt-homes-hideaways-promo/)、[upgradedpoints](https://upgradedpoints.com/news/homes-hideaways-hyatt-promo/)
 
 ### IHG 提醒 Ambassador 付費續約或加入，住 2 晚付費夜可得 10K 點，點數續約者也適用（12/31（四）截止）
 
@@ -290,35 +290,59 @@ IHG Ambassador 加入或續約住 2 晚得 10K 點，點數續約也適用。
 
 來源：[loyaltylobby](https://loyaltylobby.com/2026/12/07/update-ihg-intercontinental-ambassador-paid-membership-renewals-with-extra-10k-bonus-points-for-2-nights-by-december-31-2026/?omhide=true)
 
-### Lufthansa Miles&More 12 月買哩程組合延長加碼 50%，聯名卡持卡人另加 10%（12/31（四）截止）
-
-12/5 後續
-
-Lufthansa 買哩程組合 50% 加碼至 12/31，六國聯名卡另加 10%。
-
-來源：[loyaltylobby](https://loyaltylobby.com/2026/12/04/lufthansa-milesmore-buy-miles-at-50-bonus-10-extra-for-cobranded-cardholders-until-december-31-2026/?omhide=true)
-
-### ALL Accor 與泰航 ROP 聯名，開啟自動轉分連住 2 晚賺 2 倍積分（2027/1/13（三）截止）
-
-12/5
-
-ALL Accor 開自動轉泰航哩程，官方管道訂房連住 2 晚賺 2 倍。
-
-來源：[travelideas](https://www.travelideas.tw/2026/12/ALL-Accor-Thai-Airways-ROP-2X-Bonus-Points.html)
-
 ## 計畫與卡片變動
 
-### World of Hyatt 與 Etihad Guest 擴大合作：菁英雙重累積、Etihad 里程可轉 Hyatt 點數，2027 年開放會籍挑戰
+### Frequent Miler：Etihad 兌換星宇頭等艙可行，但取消規則嚴苛不建議輕易轉點
 
-12/11・新
+12/8 首報、12/12 後續・新
 
-Hyatt 與 Etihad 菁英雙重累積，Etihad 里程可 2.5:1 轉 Hyatt 點數。
+Frequent Miler 稱 Etihad 起飛前 72 小時內不能取消，不建議輕易轉點。
 
-來源：[frequentmiler](https://frequentmiler.com/world-of-hyatt-etihad-partnership-expanding-with-dual-accrual-and-point-conversions/)、[vftw](https://viewfromthewing.com/hyatt-and-etihad-add-double-dipping-for-elites-points-conversions-become-a-great-use-of-orphaned-miles/)、[omaat](https://onemileatatime.com/news/etihad-hyatt-partnership/)、[loyaltylobby](https://loyaltylobby.com/2026/12/10/hyatt-etihad-launch-loyalty-partnership-with-cross-earnings-and-status-fast-track/?omhide=true)、[travelonpoints](https://travel-on-points.com/hyatt-and-etihad-partnership/)、[pointstalent](https://www.pointstalent.com/2026/12/10/hyatt-etihad-guest-partnership-2026-12.html)、[tpg](https://thepointsguy.com/news/hyatt-etihad-partnership/)、[upgradedpoints](https://upgradedpoints.com/news/hyatt-etihad-guest-loyalty-partnership/)
+來源：[frequentmiler](https://frequentmiler.com/now-redeem-etihad-miles-for-starlux-first-class/)、[omaat](https://onemileatatime.com/news/redeem-etihad-guest-miles-starlux-first-class/)、[pointstalent](https://www.pointstalent.com/2026/12/07/ey-miles-redeeming-jx-first-class.html)
+
+### 凱悅與阿提哈德合作：Etihad 哩程轉凱悅限須連結帳號，凱悅轉哩程免連結
+
+12/11 首報、12/12 後續・新
+
+Etihad 轉凱悅須連結帳號，反向免連結，兩站都不建議凱悅轉出。
+
+來源：[travelideas](https://www.travelideas.tw/2026/12/World-of-Hyatt-Etihad-Guest-Partnership-Dual-Earn-Two-Way-Transfer.html)、[tlfl](https://www.turningleftforless.com/news-offers-hyatt-etihad-improve-loyalty-partnership-more-ways-to-get-skyteam-elite-plus-your-chance-to-win-a-100-amazon-voucher/)、[hfp](https://www.headforpoints.com/2026/12/11/hyatt-and-etihad-announce-loyalty-partnership/)、[frequentmiler](https://frequentmiler.com/world-of-hyatt-etihad-partnership-expanding-with-dual-accrual-and-point-conversions/)、[vftw](https://viewfromthewing.com/hyatt-and-etihad-add-double-dipping-for-elites-points-conversions-become-a-great-use-of-orphaned-miles/)、[omaat](https://onemileatatime.com/news/etihad-hyatt-partnership/)、[loyaltylobby](https://loyaltylobby.com/2026/12/10/hyatt-etihad-launch-loyalty-partnership-with-cross-earnings-and-status-fast-track/?omhide=true)、[travelonpoints](https://travel-on-points.com/hyatt-and-etihad-partnership/)
+
+### Frequent Miler 認為 Chase Sapphire Vista 可能推出，並預期傳聞福利會縮水
+
+12/8 首報、12/9 後續、12/12 後續・新
+
+Frequent Miler 據商務版網域研判 Sapphire Vista 可能推出，預期福利縮水。
+
+來源：[frequentmiler](https://frequentmiler.com/is-a-chase-sapphire-vista-product-coming-soon/)、[omaat](https://onemileatatime.com/reviews/credit-cards/chase/chase-sapphire-vista/)、[doctorofcredit](https://www.doctorofcredit.com/rumor-chase-sapphire-vista-specifics-395-annual-fee-920-in-credits/)、[vftw](https://viewfromthewing.com/rumored-new-chase-sapphire-vista-fills-the-700-gap-between-preferred-and-reserve/)、[usccg](https://www.uscreditcardguide.com/chase-sapphire-xiliejiangtuichuxinka-vista/)、[upgradedpoints](https://upgradedpoints.com/news/chase-sapphire-vista-credit-card/)
+
+### ALL Accor 與 Uber 合作在法國、德國、波蘭等 7 國上線累點
+
+12/12・新
+
+ALL Accor 與 Uber 在法德波等 7 國上線累點，Uber One 會員可得 Silver。
+
+來源：[loyaltylobby](https://loyaltylobby.com/2026/12/11/all-accor-uber-earnings-now-live-in-france-germany-poland-morocco-saudi-arabia-uae-qatar/?omhide=true)
+
+### 英航 2027/1/4 起 Royal Jordanian Gold Sparrow 在英航降為 oneworld Ruby
+
+12/12・新
+
+英航 2027/1/4 起將 Royal Jordanian Gold Sparrow 視為 oneworld Ruby。
+
+來源：[princeoftravel](https://princeoftravel.com/news/british-airways-royal-jordanian-sapphire/)
+
+### awardwallet 整理肯尼亞航空會籍匹配，Hyatt、Marriott、Radisson 指定等級菁英付 $299 可得 SkyTeam Elite Plus
+
+12/9 首報、12/12 後續・新
+
+肯尼亞航空會籍效期自核准起 12 個月，12/31 前獲批另得 2,500 點。
+
+來源：[awardwallet](https://awardwallet.com/airlines/kenya-airways-status-match-offer/)、[pointstalent](https://www.pointstalent.com/2026/12/08/kenya-airways-status-match-marriott-hyatt-radisson-2026-12.html)
 
 ### ALL Accor+ Explorer 會籍權益擴展至土耳其飯店，Sofitel、Emblems、MGallery 暫不適用專屬權益
 
-12/11・新
+12/11
 
 ALL Accor+ Explorer 權益擴及土耳其，三品牌暫不適用專屬權益。
 
@@ -326,15 +350,15 @@ ALL Accor+ Explorer 權益擴及土耳其，三品牌暫不適用專屬權益。
 
 ### travelideas 彙整凱悅 Under Canvas 營地清單：共 18 處，Category 6 有 13 處，Santa Fe 預計 2027/4 開幕
 
-12/5 後續、12/11 後續・新
+12/11 後續
 
 travelideas 列 Under Canvas 18 處分級，四處與 frequentmiler 先前分級不同。
 
-來源：[travelideas](https://www.travelideas.tw/2026/12/World-of-Hyatt-Under-Canvas-2027-Award-Chart-Categories-Guide.html)、[frequentmiler](https://frequentmiler.com/world-of-hyatt-adds-under-canvas-into-award-chart-as-separate-brand/)、[omaat](https://onemileatatime.com/news/under-canvas-world-of-hyatt/)、[tpg](https://thepointsguy.com/news/world-of-hyatt-under-canvas-2027-updates/)
+來源：[travelideas](https://www.travelideas.tw/2026/12/World-of-Hyatt-Under-Canvas-2027-Award-Chart-Categories-Guide.html)
 
 ### Alaska Atmos Rewards 獎勵機票官網已無法更換其他航空常客號碼
 
-12/11・新
+12/11
 
 Atmos Rewards 官網關閉漏洞，獎勵機票不能再換成其他航空常客號碼。
 
@@ -372,29 +396,13 @@ IndiGo 累積 Avios 限自家航班，QR 班號轉乘固定 300 或 600 Avios，
 
 來源：[mainlymiles](https://mainlymiles.com/2026/12/08/cathay-pacific-cuts-fuel-surcharges-from-16-december-2026/)、[suitesmile](https://suitesmile.com/blog/2026/12/08/cathay-pacific-fuel-surcharges-cut-dec-2026/)
 
-### 傳 Chase Sapphire Vista 年費 $395，讀者爆料含 $920 抵免與超市 4x
-
-12/8 首報、12/9 後續
-
-傳 Sapphire Vista 年費 $395、抵免最高 $920，DoC 認為上市前可能縮水。
-
-來源：[omaat](https://onemileatatime.com/reviews/credit-cards/chase/chase-sapphire-vista/)、[doctorofcredit](https://www.doctorofcredit.com/rumor-chase-sapphire-vista-specifics-395-annual-fee-920-in-credits/)、[vftw](https://viewfromthewing.com/rumored-new-chase-sapphire-vista-fills-the-700-gap-between-preferred-and-reserve/)、[usccg](https://www.uscreditcardguide.com/chase-sapphire-xiliejiangtuichuxinka-vista/)、[upgradedpoints](https://upgradedpoints.com/news/chase-sapphire-vista-credit-card/)
-
-### 肯尼亞航空會籍匹配新增 Marriott、Hyatt、Radisson，可直接匹配天合聯盟超級精英，但台灣證件不能申請
-
-12/9
-
-KQ 會籍匹配新增萬豪、Hyatt、Radisson 直達 Platinum，台灣證件不能申請。
-
-來源：[pointstalent](https://www.pointstalent.com/2026/12/08/kenya-airways-status-match-marriott-hyatt-radisson-2026-12.html)
-
 ### United Saver 商務艙漲價疑為臨近出發加價，Frequent Miler 與 pointstalent 說法不同
 
-12/5 首報、12/8 後續
+12/8 後續
 
 United Saver 商務艙漲價，pointstalent 認為是 30 天內臨期加價。
 
-來源：[frequentmiler](https://frequentmiler.com/united-increases-saver-award-pricing-across-many-destinations/)、[pointstalent](https://www.pointstalent.com/2026/12/06/ua-close-in-award-pricing-2026-12.html)、[vftw](https://viewfromthewing.com/united-airlines-raises-saver-business-class-awards-to-europe-even-cardholders-need-more-miles/)、[travelonpoints](https://travel-on-points.com/united-airlines-biz-class-devaluation/)、[upgradedpoints](https://upgradedpoints.com/news/united-business-class-award-price-increase/)
+來源：[frequentmiler](https://frequentmiler.com/united-increases-saver-award-pricing-across-many-destinations/)、[pointstalent](https://www.pointstalent.com/2026/12/06/ua-close-in-award-pricing-2026-12.html)
 
 ### Chase Sapphire 推薦條款曾列 Vista 為適用卡後移除，2027/1/7 起推薦限制不變
 
@@ -436,35 +444,51 @@ Hilton Lifetime Diamond 追蹤上線，App 的 Status 分頁可看年數、住�
 
 來源：[awardwallet](https://awardwallet.com/news/travel-news-roundup-december-5-2026/)、[hfp](https://www.headforpoints.com/2026/12/05/avios-balance-boost-devalued/)
 
-### Capital One Venture X 的 Priority Pass 訪客費也將調漲至 $38
-
-12/5 後續
-
-Capital One Venture X 的 Priority Pass 付費訪客費 2027/1/6 起由 $35 漲至 $38。
-
-來源：[doctorofcredit](https://www.doctorofcredit.com/credit-cards-increasing-priority-pass-guest-fees-from-35-to-38/)
-
-### One Harmony 因系統問題，2026 年會籍等級延長保留到 2027 會籍年
-
-12/5
-
-One Harmony 因系統問題，2026 年會籍等級保留到 2027 會籍年。
-
-來源：[loyaltylobby](https://loyaltylobby.com/2026/12/04/one-harmony-okura-nikko-jal-city-extends-membership-tiers-by-12-months/?omhide=true)
-
 ## 獎位與航線
 
-### 國泰 A330 區域商務艙 Aria Studio 首架預計 2027 年 1 月投入營運
+### 新航 2027/12/1 至 2028/1/31 A380 重返新加坡－香港，Suites Saver 單程 47,500 哩
 
-12/11・新
+12/12・新
 
-國泰 A330 區域商務艙 Aria Studio 首架 2027 年 1 月啟用，2028 年底改裝完成。
+新航 A380 於 2027/12 至 2028/1 重返新港線，Suites Saver 單程 47,500 哩。
 
-來源：[omaat](https://onemileatatime.com/news/cathay-pacific-a330-aria-studio-regional-business-class/)
+來源：[mainlymiles](https://mainlymiles.com/2026/12/11/singapore-airlines-bringing-the-a380-back-to-hong-kong-in-december-2027/)
+
+### 國泰 A330 Aria Studio 座艙細節出爐：32 席 Business Class，經濟艙 265 席
+
+12/11 首報、12/12 後續・新
+
+國泰 A330 Aria Studio 商務艙 32 席，經濟艙 265 席，1 月起啟用。
+
+來源：[mainlymiles](https://mainlymiles.com/2026/12/11/cathay-pacifics-new-flat-bed-regional-business-class-launching-in-january-2027/)、[suitesmile](https://suitesmile.com/blog/2026/12/11/cathay-pacific-unveils-aria-studio-regional-business-class/)、[milelion](https://milelion.com/2026/12/11/cathay-pacific-launching-aria-studio-regional-business-class-in-january-2027/)、[omaat](https://onemileatatime.com/news/cathay-pacific-a330-aria-studio-regional-business-class/)
+
+### 華航 787-9 首航延後，暫排 2027/7/1 先飛福岡、大阪、首爾
+
+12/12・新
+
+華航 787-9 首航暫排 2027/7/1，先飛福岡、大阪關西、首爾仁川。
+
+來源：[omaat](https://onemileatatime.com/news/china-airlines-boeing-787/)、[aeroroutes](https://www.aeroroutes.com/eng/261210-cins27789)
+
+### 長榮 777-300ER 客艙改裝延至 2027 至 2028 年，預計 20 架換新座椅
+
+12/12・新
+
+長榮 20 架 777-300ER 改裝延至 2027 至 2028 年，換新座椅並增加商務艙席位。
+
+來源：[omaat](https://onemileatatime.com/news/eva-air-upgrading-boeing-777-cabins/)
+
+### 華航 2027 夏季長程調整：法蘭克福改 777-300ER，紐約取消每週第 5 班，溫哥華改 A350-900
+
+12/12・新
+
+華航 2027/3/28 起法蘭克福改 777-300ER、溫哥華改 A350-900。
+
+來源：[aeroroutes](https://www.aeroroutes.com/eng/261210-cins27)
 
 ### 星宇台北－鳳凰城 2027/3/28 起由每週 4 班增至 5 班
 
-12/11・新
+12/11
 
 星宇桃園－鳳凰城 2027/3/28 起計畫增至每週 5 班，A350-1000 執飛。
 
@@ -472,7 +496,7 @@ One Harmony 因系統問題，2026 年會籍等級保留到 2027 會籍年。
 
 ### Air Canada 787-10 倫敦航班班號與機型細節：法蘭克福視第二架交機，羽田由 777-300ER 換機
 
-12/10 首報、12/11 後續・新
+12/10 首報、12/11 後續
 
 Air Canada 787-10 公布倫敦、法蘭克福班號，羽田線將取代 777-300ER。
 
@@ -480,7 +504,7 @@ Air Canada 787-10 公布倫敦、法蘭克福班號，羽田線將取代 777-300
 
 ### awardwallet：Aeroplan DEC2026 可與 HotelSavers 費率疊加
 
-12/8 首報、12/11 後續・新
+12/8 首報、12/11 後續
 
 awardwallet：Aeroplan DEC2026 可疊加 HotelSavers，不需登錄。
 
@@ -509,22 +533,6 @@ lalf 預期日航鳳凰城－成田若釋出夥伴獎位，AAdvantage 商務艙�
 法航 2027/7/5 起巴黎－上海浦東由每週 7 班增至 10 班。
 
 來源：[aeroroutes](https://www.aeroroutes.com/eng/261208-afns27pvg)
-
-### Etihad Guest 點數首度可兌換星宇頭等艙，大阪線 45K 起、札幌線 54K
-
-12/8
-
-Etihad Guest 首度可換星宇頭等艙，日本線 45K 起，跨洋 200K。
-
-來源：[omaat](https://onemileatatime.com/news/redeem-etihad-guest-miles-starlux-first-class/)、[pointstalent](https://www.pointstalent.com/2026/12/07/ey-miles-redeeming-jx-first-class.html)
-
-### 卡達航空 Privilege Deals 12 月獎勵票 75 折，milelion 補充兌換人數、獎勵段費與日曆提醒（12/14（一）截止）
-
-12/7 首報、12/8 後續
-
-卡達 Privilege Deals 75 折，milelion 補段費與權益，各站價格不一。
-
-來源：[milelion](https://milelion.com/2026/12/07/qatar-airways-privilege-deals-save-25-off-selected-awards-for-december-2026-and-january-2027/)、[suitesmile](https://suitesmile.com/blog/2026/12/07/qatar-airways-privilege-deals-dec-2026/)、[upgradedpoints](https://upgradedpoints.com/news/qatar-airways-monthly-avios-award-deals/)、[loyaltylobby](https://loyaltylobby.com/2026/12/06/qatar-airways-privilege-deals-discounted-awards-for-travel-december-5-january-31-2027-book-by-december-14/?omhide=true)、[mainlymiles](https://mainlymiles.com/2026/12/07/qatar-airways-privilege-deals-for-december-and-january/)
 
 ### loyaltylobby 作者分享：Miles&More 首爾至德國商務艙 60,535 哩成功兌換
 
@@ -566,27 +574,51 @@ Air Canada 溫哥華－曼谷 2027/5/7 至 10/30 停飛，改為冬季季節航�
 
 來源：[aeroroutes](https://www.aeroroutes.com/eng/261204-acns27bkk)
 
-### 國泰 2027 北半球夏季香港－馬德里維持每週 7 班
-
-12/5
-
-國泰 2027 夏季香港－馬德里維持每週 7 班 A350-900。
-
-來源：[aeroroutes](https://www.aeroroutes.com/eng/261204-cxns27mad)
-
-### 國泰 2027/1/8 起新開香港－哈爾濱航線，每週 4 班 A321neo
-
-12/5
-
-國泰 2027/1/8 起新開香港－哈爾濱，每週 4 班 A321neo。
-
-來源：[aeroroutes](https://www.aeroroutes.com/eng/261204-cx1q27hrb)
-
 ## 航訊
+
+### 星宇鳳凰城航班異動與新增
+
+12/12・新
+
+鳳凰城－桃園 JX025 於 2027/3/27 至 6/29、9/2 至 10/28 的每週二四六日改為 23:10 起飛、兩天後 04:55 抵桃園；2027/7/2 至 8/27 新增每週五 A350-1000 航班
+
+來源：[sabretn](https://www.sabretn.com.tw/News/InfoPage?id=25278)
+
+### 星宇台中－釜山航班新增
+
+12/12・新
+
+台中－釜山 JX310/311，A321neo，2027/4/1 至 10/28 每週四；2027/3/29 至 10/30 每週一、六
+
+來源：[sabretn](https://www.sabretn.com.tw/News/InfoPage?id=25277)
+
+### 卡達航空加密杜哈－馬尼拉
+
+12/12・新
+
+杜哈－馬尼拉 12/19 起由每週 18 班增至 21 班，777-300ER
+
+來源：[aeroroutes](https://www.aeroroutes.com/eng/261210-qrdec26mnl)
+
+### TransNusa 加密峇里島－伯斯
+
+12/12・新
+
+峇里島－伯斯 12/16 起由每週 21 班增至 24 班，A320
+
+來源：[aeroroutes](https://www.aeroroutes.com/eng/261210-8bdec26per)
+
+### 大韓航空 2027 夏季加密華府航線
+
+12/12・新
+
+首爾仁川－華盛頓杜勒斯 2027/5/10 至 8/30 由每週 7 班增至 10 班，777-300ER
+
+來源：[aeroroutes](https://www.aeroroutes.com/eng/261210-kens27iad)
 
 ### 星宇航班異動：澳門、馬尼拉、福岡、沖繩
 
-12/11・新
+12/11
 
 桃園－澳門 2027/2/3 至 3/24 週三：JX201 取消，新增 JX3201（2/3、2/10 A350-900，2/17 起 A330-900neo）；JX202 時間改為 11:40 至 13:30，其中 2/3、2/10 由 A330-900neo 改 A350-900。桃園－馬尼拉 JX785/786 於 2027/1/5 週二改 A350-900。桃園－福岡 2027/2/3 至 3/24 週三新增 JX842/843，由 A330-900neo 執飛。桃園－沖繩 JX870/871 於 2027/1/5 週二改 A321neo。
 
@@ -594,7 +626,7 @@ Air Canada 溫哥華－曼谷 2027/5/7 至 10/30 停飛，改為冬季季節航�
 
 ### 華航攜手加拿大 Yukon 北方航空聯程
 
-12/11・新
+12/11
 
 CI/4N 聯程票經溫哥華轉機，可到基隆拿、白馬市、維多利亞；黃刀鎮、道森市、伊努維克需經白馬市轉機。
 
@@ -602,7 +634,7 @@ CI/4N 聯程票經溫哥華轉機，可到基隆拿、白馬市、維多利亞�
 
 ### IndiGo 北半球冬季東亞航線調整
 
-12/11・新
+12/11
 
 德里－曼谷 12/28 起增至每週 19 班；德里－新加坡 12/20 起增至每日 2 班；德里－香港 1/9 起改 A320neo；加爾各答－上海浦東 11/30 起減至每週 3 班。
 
@@ -776,43 +808,19 @@ Air Astana班號掛日航東京羽田－福岡、沖繩、大阪關西、大阪�
 
 來源：[aeroroutes](https://www.aeroroutes.com/eng/261204-hoapr27au)
 
-### 星宇布拉格航班異動
-
-12/5
-
-桃園－布拉格 JX101：2027/3/30 至 10/30 週二四六取消；2027/3/28 至 10/29 週一三五日新增，機型 A350-1000。JX102：2027/3/30 至 10/30 週二四六時間異動並由 A350-900 改 A350-1000；2027/3/29 至 10/25 週一新增，機型 A350-1000
-
-來源：[sabretn](https://www.sabretn.com.tw/News/InfoPage?id=25252)
-
-### ZIPAIR 2027年2月東京－桃園包機
-
-12/5
-
-東京成田－桃園包機，2027/2/3 至 2/5 與 2/8 至 2/10 去程，波音 787-8，回程隔日凌晨返東京
-
-來源：[aeroroutes](https://www.aeroroutes.com/eng/261204-zgfeb27tpe)
-
-### Arkia 特拉維夫－馬尼拉延至2月
-
-12/5
-
-特拉維夫－馬尼拉新航線首航由 2026/12/21 延至最快 2027/2/14，A330-200，去程週日、回程週一
-
-來源：[aeroroutes](https://www.aeroroutes.com/eng/261204-izfeb27mnl)
-
-### ZIPAIR 2027年第1季拉斯維加斯、奧蘭多包機
-
-12/5
-
-東京成田－拉斯維加斯 2027/1/5 去程、2027/1/9 回程；東京成田－奧蘭多 2027/2/24、3/1、3/6、3/11，皆為波音 787-8
-
-來源：[aeroroutes](https://www.aeroroutes.com/eng/261204-zg1q27us)
-
 ## 卡片速覽
+
+### Bank of America Business Advantage Travel Rewards
+
+12/12・新
+
+無年費，無海外交易手續費，開卡禮 50,000 點須開戶後 90 天內消費滿 $5,000，購物享 7 個結帳週期 0% APR。一般消費 1.5 倍，BofA Travel 旅遊消費 3 倍，持 BofA 商業支票帳戶並達 Preferred Rewards for Business Platinum Honors 者一般消費最高 2.62 倍。過去 24 個月內持有過其他 BofA 商務卡者不會核准。點數不能轉點，不如可轉點的卡。
+
+來源：[awardwallet](https://awardwallet.com/credit-cards/bank-of-america/bank-of-america-business-advantage-travel-rewards/)
 
 ### Citi / AAdvantage 三張熱門卡比較
 
-12/11・新
+12/11
 
 Platinum Select 首年免年費，之後 $99（2027/1/24 起 $150），限時 8 萬哩，4 個月內消費 $3,500，含 AA 國內線第一件免費託運與優先登機；Globe 年費 $350，6 萬哩，3 個月內消費 $4,000，每年 4 次 Admirals Club 入場；Executive World Legend 年費 $695，含 Admirals Club 會籍，8 萬哩，3 個月內消費 $8,000。作者建議依搭乘 American Airlines 的頻率與是否常用 Admirals Club 挑卡。
 
@@ -820,7 +828,7 @@ Platinum Select 首年免年費，之後 $99（2027/1/24 起 $150），限時 8 
 
 ### Amex Platinum 與 Chase Sapphire Reserve 比較
 
-12/11・新
+12/11
 
 作者選了 Amex Platinum（年費 $895），Chase Sapphire Reserve 年費 $795。理由是轉點夥伴獨特、高端旅遊權益較佳，且多項抵用額符合自己的消費習慣，較容易回本。Amex Platinum 的 Fine Hotels + Resorts 抵用額 2027 年起也會要求至少住 2 晚。
 
@@ -828,7 +836,7 @@ Platinum Select 首年免年費，之後 $99（2027/1/24 起 $150），限時 8 
 
 ### Chase United Quest
 
-12/11・新
+12/11
 
 年費 $350，不免首年，開卡禮 7 萬至 11 萬點不等。United 消費 4 倍，每年 $200 United Travel Bank、每年 $150 JSX 與 $150 Renowned 酒店抵用，行李免費託運 2 件。作者認為比 United Explorer 福利多，適合部分人長期持有。
 
@@ -882,61 +890,41 @@ Amex Platinum 年費 $895，開卡禮最高 175,000 點（半年內消費 $12,00
 
 來源：[vftw](https://viewfromthewing.com/bilt-palladium-review-why-i-put-so-much-spending-on-this-card-and-the-choice-that-preserves-its-best-rewards/)
 
-### Citi / AAdvantage Business World Elite Mastercard
-
-12/5
-
-首年免年費。持卡即免除 AAdvantage Business 兌換或轉出哩程須有 5 位已登記活躍旅客，以及一個曆年內 $5,000 美航機票消費的門檻；2027/1/24 起年費上調並新增權益。作者認為此卡讓小企業更快用到里程。
-
-來源：[awardwallet](https://awardwallet.com/credit-cards/american-aadvantage/citi-business-card-benefits-for-aadvantage-business-program/)
-
-### Capital One Venture Rewards 與 Venture X
-
-12/5
-
-作者夫妻各持一張，年費合計 $490。Venture Rewards 年費 $95，開卡禮 75,000 哩加 $300 Capital One Travel 住宿額度（須首年內使用），消費 $4,000，優惠即將結束。Venture X 年費 $395，每年另有 $300 旅遊額度與 10,000 哩週年禮。
-
-來源：[tpg](https://thepointsguy.com/credit-cards/capital-one-venture-rewards-venture-x-couples-strategy/)
-
-### Capital One Venture Rewards
-
-12/5
-
-年費 $95，不免首年年費。目前開卡禮 75,000 哩加 $300 Capital One Travel 住宿額度，3 個月內消費 $4,000，12/7 到期。無海外交易手續費，申請會查三家信用局。usccg 寫 48 個月內拿過 Venture 或 Venture X 開卡禮者不能再申請此卡。
-
-來源：[usccg](https://www.uscreditcardguide.com/capital-one-venture/)
-
-### Chase Sapphire Reserve
-
-12/5
-
-年費 $795。目前開卡禮 100,000 點 Ultimate Rewards，3 個月內消費 $6,000，無已知截止日。作者估值約 $1,700。過去曾到 150,000 點，作者認為適合重視餐飲、旅遊與貴賓室者。
-
-來源：[omaat](https://onemileatatime.com/reviews/credit-cards/chase/chase-sapphire-reserve-bonus/)
-
 ## 評測與遊記
+
+### TAP Air Portugal Premium Lounge Tejo：里斯本機場（LIS）申根區出發貴賓室
+
+12/12・新
+
+來源：[lalf](https://liveandletsfly.com/tap-air-portugal-premium-lounge-tejo-lisbon-review/)
+
+### 加拿大蒙特婁 Vogue Montreal（Hilton Curio Collection）Fine Hotels + Resorts 住宿評測
+
+12/12・新
+
+來源：[frequentmiler](https://frequentmiler.com/vogue-montreal-hilton-curio-collection-fine-hotels-resorts-bottom-line-review/)
 
 ### JW Marriott Johor Bahru 新開幕住宿評測：設施多未完工，建議暫緩
 
-12/11・新
+12/11
 
 來源：[milelion](https://milelion.com/2026/12/10/jw-marriott-johor-bahru-review-not-ready-for-prime-time/)
 
 ### 2026 年飛歐洲六種點數用法：Iberia A321XLR、Lufthansa A380、Condor、American Airlines 等
 
-12/11・新
+12/11
 
 來源：[upgradedpoints](https://upgradedpoints.com/news/great-flights-europe-points-2026/)
 
 ### 上海靜安瑞吉酒店（The St. Regis Shanghai Jingan）：用 Amex FHR 訂房，升等 Manor Deluxe 房
 
-12/11・新
+12/11
 
 來源：[upgradedpoints](https://upgradedpoints.com/travel/hotels/st-regis-shanghai-jingan-review/)
 
 ### 2025 年 6 月 Hotel La Compañía Casco Antiguo 巴拿馬市舊城區住宿評測
 
-12/11・新
+12/11
 
 來源：[upgradedpoints](https://upgradedpoints.com/travel/hotels/hotel-la-compania-casco-antiguo-review/)
 
@@ -1011,39 +999,3 @@ Amex Platinum 年費 $895，開卡禮最高 175,000 點（半年內消費 $12,00
 12/6
 
 來源：[pointstalent](https://www.pointstalent.com/2026/12/05/sas-a330-cph-jfk-business-class-review.html)
-
-### Park Hyatt Los Cabos At Cabo Del Sol 墨西哥洛斯卡沃斯：套房寬敞、餐飲出色的度假村
-
-12/5
-
-來源：[omaat](https://onemileatatime.com/reviews/park-hyatt-los-cabos-cabo-del-sol/)
-
-### Turkish Airlines 六大洲挑戰第四篇：開羅與德班繞道飛墨爾本的商務艙行程
-
-12/5
-
-來源：[omaat](https://onemileatatime.com/community-stories/six-continents-challenge-convoluted-route-australia/)
-
-### United Polaris 商務艙 A321XLR 首航跨大西洋：都柏林飛華盛頓特區
-
-12/5
-
-來源：[hfp](https://www.headforpoints.com/2026/12/04/review-united-polaris-a321xlr-review/)
-
-### 貝里斯 Ambergris Caye San Pedro 的 Alaia Belize（Marriott Autograph Collection）住宿評測
-
-12/5
-
-來源：[frequentmiler](https://frequentmiler.com/alaia-belize-marriott-autograph-collection-bottom-line-review/)
-
-### Hyde Mexico City Reforma 墨西哥城：Platinum King Suite City View 入住評測
-
-12/5
-
-來源：[upgradedpoints](https://upgradedpoints.com/news/hyde-mexico-city-reforma-review/)
-
-### Marriott Marquis Houston 德州休士頓市中心：Cosmopolitan suite 與屋頂 Texas 形懶人河的節慶住宿
-
-12/5
-
-來源：[upgradedpoints](https://upgradedpoints.com/travel/hotels/marriott-marquis-houston-review/)
