@@ -1,6 +1,6 @@
 ---
 title: "里程文摘"
-date: 2026-12-18T10:54:23+08:00
+date: 2026-12-18T12:48:48+08:00
 description: "Hilton Honors 2027 Q1「More Stays, More Points」每次入住 1,000 點，每滿 5 次再加 5,000 點，須登錄"
 from: 2026-12-12
 to: 2026-12-18
@@ -198,7 +198,7 @@ Sapphire Reserve Business 開卡禮回到 200k，年費 $795，首年值得申�
 
 12/12 後續
 
-希爾頓亞太大促日本酒店 12/4 起單晚可訂，會員 75 折，訂房至 2027/1/12。
+The Hilton Sale APAC 條款更新：日本參與酒店 12/4（含當日）起成立的新預訂，不再須連住至少 2 晚，單晚即可用優惠；12/4 前成立的訂單不追溯，仍依預訂當時條款。Hilton Honors 會員享 75 折（非會員 8 折），訂房至 2027/1/12，住宿至 2027/6/30，仍須提前 7 天預訂，全額預付不可更改退款。個別酒店仍可能另設最低入住晚數、限指定房型或不適用日期，下單前以訂房頁面為準。
 
 來源：[travelideas](https://www.travelideas.tw/2026/12/Hilton-sale-apac-japan-no-2-night-minimum-25-off.html)
 
@@ -224,7 +224,7 @@ ALL Accor 受邀會員保 Platinum 書面報價為 12:1，另有 11:1 回報。
 
 12/18・新
 
-日航台日線燃油附加費每段漲 USD6，兵險嬰兒也須支付。
+日航集團台日線（含聯營航班）燃油附加費（YQF）調整：沖繩航線每航段由 USD39 調升為 USD45，其他台日航線每航段由 USD86 調升為 USD92。適用 2027/1/1 至 2027/2/28 開票，大人、孩童、佔位嬰兒同價，不佔位嬰兒免收。旅客自願更改日期時，全程未使用者異動任何航段一律全程重新計價，部分使用者異動時維持原票金額。兵險附加費（YQI）每航段 USD4，大人、孩童、嬰兒同價。
 
 來源：[sabretn](https://www.sabretn.com.tw/News/InfoPage?id=25293)
 
@@ -232,7 +232,7 @@ ALL Accor 受邀會員保 Platinum 書面報價為 12:1，另有 11:1 回報。
 
 12/17 首報、12/18 後續・新
 
-lalf 整理 Aeroplan 新增的 RwandAir 航網，含布魯塞爾、杜拜、倫敦，長程用 A330，短程用 737。
+lalf 指出，Aeroplan 自 12/16 起開放兌換 RwandAir。RwandAir 在 Kigali 以外的洲外航點有布魯塞爾、多哈、杜拜、倫敦希斯洛與巴黎戴高樂，非洲境內航點包括 Accra、Bangui、Bujumbura、Douala、Entebbe、Harare、約翰尼斯堡、Kilimanjaro、Lagos、Libreville、Lusaka、奈洛比與 Zanzibar。長程航線使用 Airbus A330-200 與 A330-300，短程使用 Boeing 737。作者另提到 RwandAir DreamMiles 會員日後也將能兌換 Air Canada 航班。
 
 來源：[lalf](https://liveandletsfly.com/aeroplan-rwandair-partnership/)、[loyaltylobby](https://loyaltylobby.com/2026/12/16/air-canada-aeroplan-two-new-redemption-partners-air-inuit-rwandair/?omhide=true)、[vftw](https://viewfromthewing.com/air-canada-adds-rwandair-awards-but-20-extra-minutes-in-business-class-can-cost-you-30000-more-points/)、[omaat](https://onemileatatime.com/news/air-canada-aeroplan-rwandair/)、[princeoftravel](https://princeoftravel.com/news/aeroplan-rwandair-redemptions/)
 
@@ -296,7 +296,7 @@ Hyatt 與 Etihad 解除連結後，重新連結可能須等至少 30 天。
 
 12/16
 
-Freedom 第二季加油、充電、運輸與現場娛樂享 5%，3 月開放登錄。
+Chase 公布 2027 年 4 月至 6 月的 Freedom 季度 5% 類別，共四項：加油站、電動車充電、大眾運輸與現場娛樂。tpg 指出第二季要到 2027/3/15 才開放登錄，登錄後合資格消費合計前 $1,500 享 5% 回饋。加油站有時連鎖便利商店或加油站旁的商店也會被歸為加油站類別，實際結果不一定。大眾運輸通常包含火車、公車、地鐵等，但實際範圍尚未確定。doctorofcredit 認為加油站類別不錯，但加油量有限，整體而言這批類別偏弱。Chase 現在會在上一季類別開放登錄的同一份新聞稿中，預告三個月後的下一季類別。
 
 來源：[doctorofcredit](https://www.doctorofcredit.com/chase-freedom-5-categories-for-q2-2027-gas-stations-ev-transit-entertainment/)
 
@@ -344,7 +344,7 @@ Aeroplan 混合行程可動態兌換 UA 非 X 艙經濟艙。
 
 12/14
 
-符合資格的美國 Amex 個人卡持卡人可透過 ChatGPT 查詢及加入優惠。
+American Express 於 12/11 在 ChatGPT 上線 AMEX Offers 功能，插件目錄標註適用對象為符合資格的美國個人卡持卡人。在 ChatGPT 插件目錄搜尋 American Express，登入 AMEX 並完成授權後，可在對話中查詢帳戶內的優惠、看條款，並把選中的優惠直接加到符合資格的卡上；聊到購物計畫時，ChatGPT 也可能主動推薦部分適用優惠。使用順序不變：先加優惠，再用加了該優惠的同一張卡完成符合條款的消費；不同卡看到的優惠可能不同，現金回饋或點數依各優惠條款發放。付款前要核對優惠加在哪張卡、消費門檻、截止日，以及是否限定網購或特定管道。
 
 來源：[uscc101](https://www.uscreditcards101.com/zh/cn/article/amex-offers-chatgpt-integration/)
 
@@ -376,7 +376,7 @@ Frequent Miler 據商務版網域研判 Sapphire Vista 可能推出，預期福�
 
 12/12
 
-ALL Accor 與 Uber 在法德波等 7 國上線累點，Uber One 會員可得 Silver。
+ALL Accor 與 Uber 的合作已在 11 月底至 12 月初陸續上線，涵蓋法國、德國、波蘭、摩洛哥、沙烏地阿拉伯、阿聯酋與卡達。連結帳號後，在這些市場搭乘 Uber 或訂外送可累積 ALL 點數，實際累點率依各市場而異。法國、德國、波蘭、沙烏地阿拉伯與卡達的 Uber One 會員可獲得 ALL Silver 會籍。作者表示叫車一向只比價格，各家產品差異不大，累到的多半只是零星小額點數。
 
 來源：[loyaltylobby](https://loyaltylobby.com/2026/12/11/all-accor-uber-earnings-now-live-in-france-germany-poland-morocco-saudi-arabia-uae-qatar/?omhide=true)
 
@@ -388,7 +388,7 @@ ALL Accor 與 Uber 在法德波等 7 國上線累點，Uber One 會員可得 Sil
 
 來源：[princeoftravel](https://princeoftravel.com/news/british-airways-royal-jordanian-sapphire/)
 
-## 獎位與航線
+## 獎勵機位與航線
 
 ### 新航 Spontaneous Escapes 北美航段整理，豪華經濟艙 56,350 哩起（12/31（四）截止）
 
