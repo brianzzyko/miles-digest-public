@@ -1,6 +1,6 @@
 ---
 title: "里程文摘"
-date: 2026-12-18T07:10:08+08:00
+date: 2026-12-18T10:54:23+08:00
 description: "Hilton Honors 2027 Q1「More Stays, More Points」每次入住 1,000 點，每滿 5 次再加 5,000 點，須登錄"
 from: 2026-12-12
 to: 2026-12-18
@@ -63,14 +63,6 @@ ALL Accor 住宿送 5,000 點須先登錄，12/20 前訂房，每人限一次。
 Marriott Escapes 會員 8 折，部分亞太飯店適用但不含台灣。
 
 來源：[loyaltylobby](https://loyaltylobby.com/2026/12/16/marriott-worldwide-20-off-escapes-for-stays-december-25-january-10-2027-book-by-sunday/?omhide=true)、[upgradedpoints](https://upgradedpoints.com/news/marriott-bonvoy-escapes/)
-
-### World of Hyatt 買點 8 折，frequentmiler 整理兌換用法與信用卡選擇（12/21（一）截止）
-
-10/22
-
-World of Hyatt 買點 8 折，每點約 2.08 美分，最低級別每晚約 62.40 美元，至 12 月 21 日。
-
-來源：[frequentmiler](https://frequentmiler.com/buy-hyatt-points/)
 
 ### World of Hyatt 買點 8 折，travelideas 估購買 11 萬點成本每點約 2.08 美分（12/21（一）截止）
 
