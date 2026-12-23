@@ -1,6 +1,6 @@
 ---
 title: "里程文摘"
-date: 2026-12-23T07:09:00+08:00
+date: 2026-12-23T10:51:02+08:00
 description: "長榮「新年迎好哩」購買哩程最高 65 折，單筆 50,000 哩以上每哩約 NT$0.871；法荷航 Flying Blue 調高獎勵機票航司附加費，亞洲航線來回最高約 1,400 歐元"
 from: 2026-12-17
 to: 2026-12-23
@@ -198,15 +198,13 @@ loyaltylobby 指出，法荷航調高航司附加費，來回最高約 1,400 歐
 
 來源：[loyaltylobby](https://loyaltylobby.com/2026/12/22/air-france-klm-flying-blue-carrier-fees-on-award-tickets-now-up-to-1400-euros-round-trip/?omhide=true)、[tlfl](https://www.turningleftforless.com/news-offers-flying-blue-redemption-cash-rises-marriott-up-to-35k-bonus-sas-20-extra-on-gift-cards-and-the-heathrow-bears-are-back/)
 
-### Amex 商務白金與金卡的 ChatGPT Business 抵用金，單一席位每月 $25 可全額抵銷
+### Amex 商務白金與金卡 ChatGPT Business 抵用金改為單筆須買至少 2 個席位
 
 11/26 首報、12/23 後續・新
 
-ChatGPT Business 可只買 1 席位，$25 月費由 Amex 商務白金與金卡抵用金全額抵銷，須先登錄。
-
-**12/23 後續**：Amex 商務白金與金卡 ChatGPT Business 抵用金改為單筆須買至少 2 個席位
-
 Amex 商務白金卡與商務金卡每曆年最高 $300 的 ChatGPT Business 抵用金，須先登錄，並在美國或美國屬地直接向 OpenAI 單筆購買至少 2 席。11/26 報導的單席 $25 全額抵銷做法不再適用，現有單席訂閱者也可能收不到抵用金。數位錢包或第三方付款可能不適用，入帳最長需 8 週。frequentmiler 推測 Amex 可能按兩席標準價格判斷，若是如此，使用優惠碼或慰留價壓低費用也可能領不到。
+
+**11/26 首報**：Amex 商務白金與金卡的 ChatGPT Business 抵用金，單一席位每月 $25 可全額抵銷
 
 來源：[frequentmiler](https://frequentmiler.com/amexs-chatgpt-benefit-now-requires-minimum-of-2-seats/)、[upgradedpoints](https://upgradedpoints.com/news/amex-updates-chatgpt-business-credit/)、[doctorofcredit](https://www.doctorofcredit.com/chatgpt-business-now-allows-one-seat-25-month-covered-by-amex-credit/)、[upgradedpoints](https://upgradedpoints.com/news/chatgpt-business-plan-covered-amex-statement-credits/)
 
