@@ -1,7 +1,7 @@
 ---
 title: "里程文摘"
-date: 2026-12-24T08:28:36+08:00
-description: "國泰 2027/1/1 起燃油附加費再降約 18%，Asia Miles 兌換票也適用；國泰香港往返台北、高雄等指定直飛航線，經濟艙及特選經濟艙最高回贈 30% 哩程，指定卡最高 35%"
+date: 2026-12-24T16:56:10+08:00
+description: "國泰 2027/1/1 起燃油附加費再降約 18%，Asia Miles 兌換票也適用"
 from: 2026-12-18
 to: 2026-12-24
 ---
@@ -42,11 +42,15 @@ Ennismore 品牌 12/27 前登錄訂房，住 1 至 2 晚 2 倍、3 晚以上 3 �
 
 ## 轉點與促銷
 
-### Miles & More 買哩程 60% 加碼限量供應，先到先得、售完不另通知（12/31（四）截止）
+### Miles & More 買哩程最高 60% 加碼限量發放，送完即止（12/31（四）截止）
 
 12/23 後續、12/24 後續・新
 
-Lufthansa Miles & More 買哩程組合的條款寫明，60% 哩程加碼數量有限，先到先得、送完為止，售完前與售完時都不會另行通知；條款另寫所有 Miles & More 會員都能購買組合。princeoftravel 寫活動至 12/31，loyaltylobby 則推測同樣是 12/31 截止。
+loyaltylobby 刊出的條款寫明，Miles & More 哩程組合的 60% 加碼限量、先到先得，發完前與發完時都不另行通知。princeoftravel 指至 12/31，loyaltylobby 則稱 12/31 只是推測。條款寫所有會員都能購買組合，但不保證拿到最高加碼。12/23 已報導，pointstalent 指 60% 主要給聯名卡戶，無卡且未買過者多為 50%，下單前請以自己帳戶顯示的加碼為準。
+
+**12/23 後續**：Lufthansa Miles & More 定向買哩程組合最高加碼 60%，omaat 認為可考慮用於集團商務艙與漢莎頭等艙
+
+omaat 列美國帳戶加碼 60% 後哩數／美元（每哩美分）：XS 8,000／150（1.88）、S 80,000／1,250（1.56）、M 160,000／2,200（1.38）、Large 240,000／3,160（1.32）。每筆限一組，每曆年最多取得 30 萬哩，不可退款，最多 5 個工作日入帳。作者提醒航司附加費高，不建議囤哩，並稱未公布截止日。pointstalent 指至 12/31，官方條款可能隨時調整或提前結束，60% 主要給聯名卡戶，無卡且未買過者多為 50%。
 
 來源：[loyaltylobby](https://loyaltylobby.com/2026/12/23/lufthansa-milesmore-buy-miles-at-60-bonus-flash-sale-until-december-31-2026/?omhide=true)、[princeoftravel](https://princeoftravel.com/deals/buy-lufthansa-miles-and-more/)、[omaat](https://onemileatatime.com/deals/buy-lufthansa-miles/)、[pointstalent](https://www.pointstalent.com/2026/12/22/airlines-miles-promotion-summary.html)
 
@@ -66,7 +70,7 @@ travelideas 指出，GHA 官方現行購買促銷條款頁註明，12/1 起的�
 
 12/24・新
 
-經現有會員推薦加入 Marriott Bonvoy 的新會員，首年內每次住宿可得 2,000 點獎勵，限前 5 次，最多 10,000 點。推薦人在新會員前 5 次住宿也各得 2,000 點，最多推薦 5 人，合計上限 50,000 點。推薦人須先透過推薦連結寄出邀請，填寫對方 Email 與自己的姓名、Email、Bonvoy 會員號。活動未公布結束日期，可能隨時下架。omaat 認為不算亮眼但聊勝於無，較適合住平價飯店、短天數的住宿。
+經現有會員推薦加入 Marriott Bonvoy 的新會員，首年內每次住宿可得 2,000 點獎勵，限前 5 次，最多 10,000 點。推薦人在新會員前 5 次住宿也各得 2,000 點，最多可因推薦 5 人獲獎，合計上限 50,000 點。推薦人須先透過推薦連結寄出邀請，填寫對方 Email 與自己的姓名、Email、Bonvoy 會員號。活動未公布結束日期，可能隨時下架。omaat 認為聊勝於無，較適合住平價飯店、短天數的住宿。
 
 來源：[omaat](https://onemileatatime.com/deals/marriott-bonvoy-refer-a-friend/)
 
@@ -220,7 +224,7 @@ IHG 宣布收購高端度假屋平台 Plum Guide，共 35,000 間房源，多在
 
 12/24・新
 
-國泰自 2027/1/1 起調降燃油附加費約 18%，按訂票日而非搭乘日計。一般票與 Asia Miles 兌換票均適用，限國泰執飛航段，香港與中國內地間不變。每段（美元）：短程 32.90→26.90、中程 56.50→46.30、長程 152.70→125。各艙等同價，香港轉機分段計收。milelion 建議機位充裕才等，含夥伴航段宜先訂，部分兌換 2027/1/5 起漲價。
+按訂票日計，限國泰執飛，香港與中國內地間不變。一般票與 Asia Miles 兌換票各艙等分段計費（美元）：短程 32.90→26.90、中程 56.50→46.30、長程 152.70→125。milelion 建議機位充裕才等，含夥伴航段宜先訂。2027/1/5 起部分夥伴兌換漲 8% 至 20%，如長程商務艙 93,000→100,000 哩。
 
 來源：[suitesmile](https://suitesmile.com/blog/2026/12/23/cathay-pacific-fuel-surcharges-cut-jan-2027/)、[milelion](https://milelion.com/2026/12/23/cathay-pacific-cuts-fuel-surcharges-again-from-1-january-2027/)
 
@@ -245,6 +249,14 @@ omaat 指出，Atmos Rewards 目前在部分航線看不到任何美國航空獎
 Alaska 代表向 Dan's Deals 表示，調整只影響少數特定市場，不代表合作夥伴獎勵機位的整體改變。Dan's Deals 列出至少 11 條雙向都查不到美國航空獎勵機位的航線，travelonpoints 查核至 12/23 仍是如此：達拉斯往返坎昆、紐約 JFK、LGA、拉斯維加斯、鳳凰城；邁阿密往返紐約 JFK、LGA；芝加哥 ORD 往返華盛頓 DCA、紐華克、費城；丹佛往返鳳凰城。其他航線仍有經濟艙單程 4,500 點起的機位。
 
 來源：[travelonpoints](https://travel-on-points.com/atmos-blocking-aa-routes/)、[frequentmiler](https://frequentmiler.com/alaska-atmos-blocking-aa-redemptions-on-some-routes-and-it-might-only-be-the-start/)、[omaat](https://onemileatatime.com/news/alaska-atmos-rewards-blocks-american-award-seats/)
+
+### Iberia Club 大砍每航段加贈會籍積分，所有艙等受影響，新開機票立即適用
+
+12/24・新
+
+Iberia Club 大幅調降每航段加贈的會籍積分（Elite Points），所有艙等與票種都受影響，新開立的機票立即適用，沒有緩衝期。每航段加贈點數依票種而定（舊→新）：短程經濟艙 75 至 150→25 至 100、短程商務艙 175 至 275→75 至 175、長程經濟艙 150 至 250→75 至 175、長程豪華經濟艙 275 至 325→100 至 250、長程商務艙（另依航線）350 至 600→200 至 600。
+
+來源：[hfp](https://www.headforpoints.com/2026/12/23/british-airways-china-southern-partnership-deepens/)
 
 ### 法荷航 Flying Blue 調高部分亞洲航線獎勵機票航司附加費，來回最高約 1,400 歐元
 
@@ -378,11 +390,11 @@ ALL Accor 與 Qantas 結束雙重累積，既有訂單有過渡安排。
 
 ## 獎勵機位與航線
 
-### 國泰香港往返台北、高雄等指定直飛航線，經濟艙及特選經濟艙最高回贈 30% 哩程，指定卡最高 35%（12/31（四）截止）
+### 國泰香港往返台北、高雄等指定直飛航線，經濟艙及特選經濟艙最高回贈 30% 哩程，Standard Chartered Cathay Mastercard 最高 35%（12/31（四）截止）
 
 12/24・新
 
-國泰指定直飛航線回贈最高 30% 哩程，指定卡最高 35%。
+國泰指定直飛獎勵票最高回贈 30% 哩程，指定卡最高 35%。
 
 來源：[loyaltylobby](https://loyaltylobby.com/2026/12/23/cathay-pacific-asia-miles-10-to-30-award-rebate-select-routes-january-7-june-30-2027/?omhide=true)、[upgradedpoints](https://upgradedpoints.com/news/cathay-pacific-award-rebate/)
 
@@ -448,67 +460,67 @@ ALL Accor 與 Qantas 結束雙重累積，既有訂單有過渡安排。
 
 ## 航訊
 
-### 長榮峴港航線增豪華經濟艙
+### 長榮峴港線新增豪華經濟艙
 
 12/24・新
 
-桃園－峴港 BR383／384 自 2027/3/15 起每日以 787 三艙服務，新增豪華經濟艙
+長榮桃園－峴港BR383／384每日航班，2027/3/15起以787三艙服務，新增豪華經濟艙
 
 來源：[sabretn](https://www.sabretn.com.tw/News/InfoPage?id=25315)
 
-### Air Astana 擴大與國泰共掛班號
+### Air Astana與國泰擴大共掛班號
 
 12/24・新
 
-國泰香港－阿拉木圖新航線 2027/1/9 開航，每週 3 班 A330-300，Air Astana 共掛班號
+國泰2027/1/9開航香港－阿拉木圖，每週3班A330-300，Air Astana同步共掛班號
 
 來源：[aeroroutes](https://www.aeroroutes.com/eng/261223-kccxcodeshare)
 
-### Uzbekistan Airways 東京增班
+### Uzbekistan Airways東京增班
 
 12/24・新
 
-塔什干－東京成田 787-8 增開每週第 3 班：2027/4/3 至 5/29、9/4 至 10/23（以塔什干出發日計）
+塔什干－東京成田2027/4/3至5/29、9/4至10/23增至每週3班，787-8（依塔什干出發日）
 
 來源：[aeroroutes](https://www.aeroroutes.com/eng/261213-hyns27nrt)
 
-### 大韓開首爾－北九州新航線
+### 大韓航空開首爾－北九州
 
 12/24・新
 
-首爾仁川－北九州每日 1 班 737 MAX 8，2027/2/1 至 3/27
+新航線：首爾仁川－北九州每日1班，737 MAX 8，2027/2/1至3/27
 
 來源：[aeroroutes](https://www.aeroroutes.com/eng/261223-ke1q27kkj)
 
-### Qanot Sharq 開雅加達新航線
+### Qanot Sharq開塔什干－雅加達
 
 12/24・新
 
-塔什干－雅加達每週 1 班，A321LR 或 A321XLR，2027/1/27 至 3/25
+新航線：2027/1/27至3/25每週三由塔什干出發，每週1班，A321LR或A321XLR
 
 來源：[aeroroutes](https://www.aeroroutes.com/eng/261222-hh1q27cgk)
 
-### Iberojet 曼谷航線暫停
+### Iberojet曼谷線暫停
 
 12/24・新
 
-馬德里－曼谷（每週 1 班）2027/1/21 至 6/17 停飛；夏季班表排定 A350-900
+馬德里－曼谷每週1班，2027/1/21至6/17暫停；2027年夏季班表排A350-900
 
 來源：[aeroroutes](https://www.aeroroutes.com/eng/261222-e91h27bkk)
 
-### Etihad 3 月調整新加坡、東京機型安排
+### Etihad 調整新加坡、東京航線機型安排
 
 12/24・新
 
-阿布達比－新加坡 2027/3/15 至 3/27 續用 787-9，取代原排定的 A380；阿布達比－東京成田 3/8 至 3/27 改用 A380，取代 A350-1000
+阿布達比－新加坡 2027/3/15 至 3/27 續用 787-9，取代原訂的 A380；阿布達比－東京成田 2027/3/8 至 3/27 由 A350-1000 改 A380
 
 來源：[aeroroutes](https://www.aeroroutes.com/eng/261222-eymar27sin)
 
-### 阿聯酋台北冬季初步班表移除第 2 班
+### 阿聯酋台北線初步班表撤下第 2 班
 
 12/24・新
 
-杜拜－台北 EK386／387（A350-900）每日第 2 班自 2027/10/31 至 2028/2/28 從初步班表移除，仍列有每日 EK366／367（A380）
+杜拜－桃園 2027/10/31 至 2028/2/28 的初步班表撤下每日第 2 班 EK386／387（A350-900）
 
 來源：[aeroroutes](https://www.aeroroutes.com/eng/261222-eknw27tpe)
 
@@ -750,7 +762,7 @@ BR1251/1252 加開 9 班：2027/1/29、2027/1/30、2027/1/31、2027/2/2、2027/2
 
 12/24・新
 
-年費 $795，3 個月刷 $6,000 送 10 萬點；作者認為開卡禮相近時，多數人選 Sapphire Preferred 較合適，但重視轉點 Hyatt 者更值得考慮 Reserve。
+年費 $795，3 個月刷 $6,000 送 10 萬點；現持卡者不能申請，曾持卡或領過此卡開卡禮者可能不符獎勵資格。作者認為開卡禮相近時，多數人選 Sapphire Preferred 較合適，但重視轉點 Hyatt 者更值得考慮 Reserve。
 
 來源：[travelonpoints](https://travel-on-points.com/review-chase-sapphire-reserve/)
 
