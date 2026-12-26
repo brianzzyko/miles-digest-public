@@ -1,7 +1,7 @@
 ---
 title: "里程文摘"
-date: 2026-12-26T07:06:01+08:00
-description: "ANA 提醒：日本以外一般會員的 IHG 加贈會籍房晚，申請額滿後可能停發"
+date: 2026-12-26T19:08:17+08:00
+description: "Rove 轉日航 Mileage Bank 最高 65% 加碼延長"
 from: 2026-12-20
 to: 2026-12-26
 ---
@@ -38,17 +38,17 @@ Ennismore 品牌 12/27 前登錄訂房，住 1 至 2 晚 2 倍、3 晚以上 3 �
 
 12/13 首報、12/26 後續・新
 
-Rove 轉日航的加碼原訂 12/24 結束，現延長至美東 12/31 23:59（台北時間 2027/1/1 12:59）。幅度為一般會員與 Gold 50%、Platinum 60%、Diamond 65%。新開日航帳戶的兌換等待期方面，vftw 引述 Rove 說法，指接收 Rove 轉點的新帳戶不受最長 60 天限制，轉點後 24 小時內即可兌換；這與先前 frequentmiler 所寫滿 7 天、tpg 所寫可能長達 60 天的說法不同。
+Rove 轉日航加碼從美東 12/24 延至 12/31 23:59（台北時間 2027/1/1 12:59）。一般會員與 Gold 50%、Platinum 60%、Diamond 65%。vftw 引述 Rove：日航新戶轉點後 24 小時內即可兌票，不受最長 60 天限制，與先前 frequentmiler 所稱滿 7 天、tpg 所稱可能長達 60 天不同。若等日航開放訂位才轉點，須再等 18 小時才處理。
 
 **12/13 首報**：Rove 12/14 起推出 12 Days of Rovemas，每日一檔優惠並含多檔轉點加碼
 
 來源：[vftw](https://viewfromthewing.com/japan-airlines-business-class-to-tokyo-for-36700-rove-miles-transfer-bonus-extended-through-new-years-eve/)、[vftw](https://viewfromthewing.com/roves-12-days-of-deals-start-december-14-pay-closest-attention-to-the-transfer-bonuses/)
 
-### 美國 Citi Strata Elite 開卡禮 75K，經 Rakuten 申請最高再得 35K Bilt 點數或 US$350
+### Citi Strata Elite 75K 開卡禮經 Rakuten 申請，最高再拿 35K Bilt 點或 $350
 
 12/26・新
 
-首 3 個月刷卡：Elite 滿 $6,000 得 75K ThankYou Points（原 100K），Strata Premier 滿 $4,000 得 60K。年費依序 $595、$95，首年不免。現持或曾持同卡者無開卡禮，Premier 含舊版。Rakuten 回饋因人而異：Elite $350 或 35K Bilt，Premier $275 或 27.5K Bilt。須持卡滿 3 個月，點數按結算時 Silver 以上計，Blue 通常減半。
+首 3 個月內，Elite（年費 $595）刷 $6,000 得 75K TYP，加 35K Bilt 或 $350；Strata Premier（年費 $95）刷 $4,000 得 60K TYP，加 27.5K Bilt 或 $275。現／曾持同卡無開卡禮（Premier 含舊版）。Rakuten 回饋須核卡後持卡滿 3 個月，金額因人而異，選 Amex MR 通常看不到。Bilt 按結算時 Silver 以上計，Blue 通常減半。
 
 來源：[pointstalent](https://www.pointstalent.com/2026/12/24/citi-strata-elite-premier-rakuten-2026-12.html)
 
@@ -204,19 +204,11 @@ travelonpoints 於 12/18 更新 Chase Offers，皆為定向優惠，須先按「
 
 loyaltylobby 讀者收到 ALL Accor 的電子郵件，內容是可用獎勵點數升級會籍，但信中沒有寫明獎勵點數換會籍點數的比率，需要打電話給 Accor 詢問報價。作者認為這對接近 Platinum 或 Diamond 的會員可能划算，但希望 Accor 事先公布點數價格；也推測這可能是 Accor 測試什麼比率會讓會員願意兌換。作者打算致電詢問能否從 Platinum 升到 Diamond，以取得 Fairmont Gold lounge 的使用資格。
 
-**12/26 後續**：ALL Accor 公開保級條款頁，限選定會員，缺口 10% 內可用獎勵點數保住會籍
+**12/26 後續**：ALL Accor 官網出現 Keep Your Status 保級頁面，限選定會員且條款列 Diamond 適用
 
-ALL Accor「Keep Your Status」官方條款限選定的 Silver、Gold、Platinum、Diamond 會員，Limitless 除外。客服啟用時須確認現有等級的保級點數缺口不超過 10%，不同於 12/18 報導的升等條件（Classic 至 Platinum，看下一等級缺口）。最晚 12/31 聯絡 ALL 客服，依現有等級及會籍點數報價，須以足額獎勵點數支付，保級至 2027/12/31。
+ALL Accor 官網已有 Keep Your Status 保級頁面，仍限選定會員使用一次。條款列 Silver、Gold、Platinum、Diamond 適用，Limitless 除外。與 12/18 報導不同，名單以 Diamond 取代 Classic，會籍點數缺口不得超過保留現級所需點數的 10%，而非按下一級計算。loyaltylobby 指獎勵點數換會籍點數為 12:1，可能變動。須於 12/31（含）前透過 ALL 客服啟用。
 
 來源：[loyaltylobby](https://loyaltylobby.com/2026/12/25/all-accor-keep-your-status-clause/?omhide=true)、[loyaltylobby](https://loyaltylobby.com/2026/12/15/all-accor-introduces-personal-upgrade-offers-conversion-of-award-to-status-points/?omhide=true)
-
-### ANA 提醒：日本以外一般會員的 IHG 加贈會籍房晚，申請額滿後可能停發
-
-12/26・新
-
-IHG 與 ANA 即將推出合作，連結帳戶功能尚未開放。ANA 公告指出，帳戶地址在日本以外、沒有菁英會籍的 ANA Mileage Club 會員，一旦申請數達指定上限，該計畫年度剩餘期間可能停發房晚。加贈 IHG One Rewards 會籍房晚：ANA 一般會員 5 晚、Bronze 10 晚、Platinum 20 晚、Diamond 38 晚、Diamond+ 68 晚。loyaltylobby 建議一般會員開放後立即連結。
-
-來源：[loyaltylobby](https://loyaltylobby.com/2026/12/25/anas-warning-about-its-ihg-status-match-for-non-status-members-may-end-early/?omhide=true)
 
 ### Alaska Atmos Rewards 部分航線查不到美國航空獎勵機位，英航仍看得到
 
@@ -384,7 +376,7 @@ Smart Traveller app 可領 GHA Gold，效期至 2027/12/31，入口可能隨時�
 
 12/26・新
 
-Flying Blue 聯運可省點數，日曆也可能漏顯低價商務艙。
+Flying Blue 商務艙聯運可能更省，日曆 Flex 價未必最低。
 
 來源：[pointstalent](https://www.pointstalent.com/2026/12/25/af-kl-flying-blue-business-award-connection-2026-12.html)
 
@@ -414,35 +406,35 @@ Flying Blue 聯運可省點數，日曆也可能漏顯低價商務艙。
 
 ## 航訊
 
-### 卡達航空增班多哈－香港
+### 卡達杜哈－香港增班
 
 12/26・新
 
-多哈－香港2027/3/4起由每週14班增至16班，6/15起增至每週21班，新增航班用A350-900
+杜哈－香港 2027/3/4 起由每週 14 班增至 16 班，6/15 起增至 21 班，新班次用 A350-900
 
 來源：[aeroroutes](https://www.aeroroutes.com/eng/261225-qr1h27hkg)
 
-### HK Express減班香港－石垣
+### HK Express 石垣島減班
 
 12/26・新
 
-香港－石垣2027/3/28至6/30由每週7班減為4班（週二、四、六、日），機型A320neo
+香港－石垣島 2027/3/28 至 6/30 由每週 7 班減至 4 班（週二、四、六、日），A320neo
 
 來源：[aeroroutes](https://www.aeroroutes.com/eng/261225-uo2q27isg)
 
-### HK Express減班香港－富國島
+### HK Express 富國島減班
 
 12/26・新
 
-香港－富國島於 2027 年北半球夏季班表中，2027/4/12 起由每週 14 班減為 11 班，第 2 班僅週二、四、五、日飛，機型 A320neo／A321neo
+香港－富國島北半球夏季班表自 2027/4/12 起由每週 14 班減至 11 班，其中一班改為週二、四、五、日飛航
 
 來源：[aeroroutes](https://www.aeroroutes.com/eng/261225-uons27pqc)
 
-### Beijing Capital復航可倫坡
+### Beijing Capital Airlines 復航可倫坡
 
 12/26・新
 
-Beijing Capital Airlines北京大興－可倫坡2027/1/16復航，每週四、六飛，機型A330-300
+北京大興－可倫坡 2027/1/16 起復航，每週 2 班（週四、六），A330-300
 
 來源：[aeroroutes](https://www.aeroroutes.com/eng/261224-jd1q27cmb)
 
@@ -498,23 +490,23 @@ Biman Bangladesh Airlines 初步班表顯示，達卡－東京成田 2027/3/28 �
 
 12/24
 
-長榮桃園－峴港BR383／384每日航班，2027/3/15起以787三艙服務，新增豪華經濟艙
+長榮桃園－峴港 BR383／384 每日航班，2027/3/15 起以 787 三艙服務，新增豪華經濟艙
 
 來源：[sabretn](https://www.sabretn.com.tw/News/InfoPage?id=25315)
 
-### Air Astana與國泰擴大共掛班號
+### Air Astana 與國泰擴大共掛班號
 
 12/24
 
-國泰2027/1/9開航香港－阿拉木圖，每週3班A330-300，Air Astana同步共掛班號
+國泰 2027/1/9 開航香港－阿拉木圖，每週 3 班 A330-300，Air Astana 同步共掛班號
 
 來源：[aeroroutes](https://www.aeroroutes.com/eng/261223-kccxcodeshare)
 
-### Uzbekistan Airways東京增班
+### Uzbekistan Airways 東京增班
 
 12/24
 
-塔什干－東京成田2027/4/3至5/29、9/4至10/23增至每週3班，787-8（依塔什干出發日）
+塔什干－東京成田 2027/4/3 至 5/29、9/4 至 10/23 增至每週 3 班，787-8（依塔什干出發日）
 
 來源：[aeroroutes](https://www.aeroroutes.com/eng/261213-hyns27nrt)
 
@@ -522,23 +514,23 @@ Biman Bangladesh Airlines 初步班表顯示，達卡－東京成田 2027/3/28 �
 
 12/24
 
-新航線：首爾仁川－北九州每日1班，737 MAX 8，2027/2/1至3/27
+新航線：首爾仁川－北九州每日 1 班，737 MAX 8，2027/2/1 至 3/27
 
 來源：[aeroroutes](https://www.aeroroutes.com/eng/261223-ke1q27kkj)
 
-### Qanot Sharq開塔什干－雅加達
+### Qanot Sharq 開塔什干－雅加達
 
 12/24
 
-新航線：2027/1/27至3/25每週三由塔什干出發，每週1班，A321LR或A321XLR
+新航線：2027/1/27 至 3/25 每週三由塔什干出發，每週 1 班，A321LR 或 A321XLR
 
 來源：[aeroroutes](https://www.aeroroutes.com/eng/261222-hh1q27cgk)
 
-### Iberojet曼谷線暫停
+### Iberojet 曼谷線暫停
 
 12/24
 
-馬德里－曼谷每週1班，2027/1/21至6/17暫停；2027年夏季班表排A350-900
+馬德里－曼谷每週 1 班，2027/1/21 至 6/17 暫停；2027 年夏季班表排 A350-900
 
 來源：[aeroroutes](https://www.aeroroutes.com/eng/261222-e91h27bkk)
 
@@ -708,7 +700,7 @@ BR1251/1252 加開 9 班：2027/1/29、2027/1/30、2027/1/31、2027/2/2、2027/2
 
 12/26・新
 
-年費 $895，6 個月刷 $12,000 最高拿 175,000 點（因人而異）；善用帳單回饋才划算。2027/1/1 起 Fine Hotels + Resorts 也須連住至少 2 晚，才能使用每半年最高 $300 的住宿抵用金。
+年費 $895，6 個月刷 $12,000 最高拿 175,000 點（因人而異）；善用帳單回饋才划算。每半年最高 $300 的住宿抵用金須以此卡透過 Amex Travel 預付指定住宿，2027/1/1 起 Fine Hotels + Resorts 也須連住至少 2 晚。
 
 來源：[travelonpoints](https://travel-on-points.com/american-express-platinum-card-review/)
 
