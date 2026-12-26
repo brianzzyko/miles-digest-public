@@ -1,9 +1,9 @@
 ---
 title: "里程文摘"
-date: 2026-12-26T19:08:17+08:00
-description: "Rove 轉日航 Mileage Bank 最高 65% 加碼延長"
-from: 2026-12-20
-to: 2026-12-26
+date: 2026-12-27T07:09:45+08:00
+description: "IHG 與全日空的合作定於 2027/1/19 啟動"
+from: 2026-12-21
+to: 2026-12-27
 ---
 
 ## 即將截止
@@ -16,7 +16,7 @@ to: 2026-12-26
 
 來源：[travelideas](https://www.travelideas.tw/2026/11/china-airlines-skyteam-award-changes.html)
 
-### ALL Accor Ennismore 品牌住宿加碼：1 至 2 晚 2 倍、3 晚以上 3 倍點數，須先登錄（12/27（日）截止）
+### ALL Accor Ennismore 品牌住宿加碼：1－2 晚 2 倍、3 晚以上 3 倍點數，須先登錄（12/27（日）截止）
 
 12/9
 
@@ -32,11 +32,59 @@ Ennismore 品牌 12/27 前登錄訂房，住 1 至 2 晚 2 倍、3 晚以上 3 �
 
 來源：[travelideas](https://www.travelideas.tw/2026/10/Marriott-tpetm-ARN.html)
 
+### 里程家 x 士林萬麗平日連住 2 晚，加贈 5 萬點 Marriott Bonvoy 積分（12/30（三）截止）
+
+10/22
+
+士林萬麗平日連住 2 晚 NT$22,000，加贈 5 萬點萬豪積分，搭配國旅補助淨成本約 NT$2,955。
+
+來源：[travelideas](https://www.travelideas.tw/2026/10/tpesh-renaissance-taipei-shihlin-hotel-2N50K.html)
+
+### Hyatt Leverage 中小企業平台重新上線，現有會員須重新申請，用 Leverage 房價訂房享雙倍基本點數（12/30（三）截止）
+
+10/30
+
+Hyatt Leverage 重新上線需重新申請，10/27 至 12/30 訂房享雙倍基本點數。
+
+來源：[loyaltylobby](https://loyaltylobby.com/2026/10/29/hyatt-leverage-relaunch-promo-double-points-for-stays-through-december-31-2026/?omhide=true)、[upgradedpoints](https://upgradedpoints.com/news/hyatt-leverage-new-platform/)
+
+### IHG 中東、非洲、印度、南亞新酒店提前 3 天預訂最高 75 折，會員再享 10% 折扣（12/30（三）截止）
+
+11/6
+
+IHG 中東、非洲、印度、南亞新酒店提前預訂最高 75 折，另有餐飲最高 7 折。
+
+來源：[travelideas](https://www.travelideas.tw/2024/01/ihg-dining-deals.html)
+
+### 定向 Amex Offer：美加墨與加勒比海 Marriott 住宿消費 $450 返 $200，限收到通知的會員（12/30（三）截止）
+
+12/3
+
+美加墨與加勒比海 Marriott 住宿滿 $450 返 $200，排除 Design Hotels 等品牌。
+
+來源：[frequentmiler](https://frequentmiler.com/marriott-amex-offer-spend-450-get-200-back-targeted-2/)
+
+### IHG One Rewards 定向販售菁英資格點數，聯名卡折扣價 $800 買 120,000 點可保級或升 Diamond（12/30（三）截止）
+
+12/16
+
+IHG 定向賣資格點數，聯名卡價 $800 可買 12 萬點升鑽。
+
+來源：[loyaltylobby](https://loyaltylobby.com/2026/12/15/ihg-buy-elite-qualifying-award-points-to-renew-or-bump-up-status-until-december-31-2026/?omhide=true)、[doctorofcredit](https://www.doctorofcredit.com/targeted-ihg-purchase-120000-points-get-diamond-status/)
+
 ## 轉點與促銷
+
+### Chase Paze 加贈 10 倍的上限各站說法不一，travelonpoints 指每張卡分開計算（12/31（四）截止）
+
+12/27 後續・新
+
+travelonpoints 指 Paze 加贈 10 倍點數的每月 1,500 美元消費上限按合資格卡分開算，每卡最多加贈 15,000 點，與 10/26 報導的合併上限不同。活動至 12/31，限個人卡，商務卡不適用。該站列出的 United 受邀卡包括 Club、Quest、Explorer、Gateway；10/26 報導的 United 優惠上限則為累計 2 萬哩。
+
+來源：[travelonpoints](https://travel-on-points.com/how-to-use-paze-for-10x-chase-ultimate-rewards/)
 
 ### Rove 轉日航 Mileage Bank 最高 65% 加碼延長（2027/1/1（五）截止）
 
-12/13 首報、12/26 後續・新
+12/13 首報、12/26 後續
 
 Rove 轉日航加碼從美東 12/24 延至 12/31 23:59（台北時間 2027/1/1 12:59）。一般會員與 Gold 50%、Platinum 60%、Diamond 65%。vftw 引述 Rove：日航新戶轉點後 24 小時內即可兌票，不受最長 60 天限制，與先前 frequentmiler 所稱滿 7 天、tpg 所稱可能長達 60 天不同。若等日航開放訂位才轉點，須再等 18 小時才處理。
 
@@ -46,7 +94,7 @@ Rove 轉日航加碼從美東 12/24 延至 12/31 23:59（台北時間 2027/1/1 1
 
 ### Citi Strata Elite 75K 開卡禮經 Rakuten 申請，最高再拿 35K Bilt 點或 $350
 
-12/26・新
+12/26
 
 首 3 個月內，Elite（年費 $595）刷 $6,000 得 75K TYP，加 35K Bilt 或 $350；Strata Premier（年費 $95）刷 $4,000 得 60K TYP，加 27.5K Bilt 或 $275。現／曾持同卡無開卡禮（Premier 含舊版）。Rakuten 回饋須核卡後持卡滿 3 個月，金額因人而異，選 Amex MR 通常看不到。Bilt 按結算時 Silver 以上計，Blue 通常減半。
 
@@ -178,29 +226,19 @@ suitesmile 以每美元累積 10 點基礎點數的品牌試算，第二次合�
 
 來源：[suitesmile](https://suitesmile.com/blog/2026/12/20/ihg-promo-2x-points-hotel-jan-2027/)、[loyaltylobby](https://loyaltylobby.com/2026/12/09/preview-ihg-one-rewards-double-points-january-1-march-31-2027/?omhide=true)、[frequentmiler](https://frequentmiler.com/ihg-promo-for-q1-2027-earn-double-points-from-your-second-stay/)、[travelideas](https://www.travelideas.tw/2026/12/IHG-2027-Q1-2X-Points.html)
 
-### ALL Accor 澳洲 164 間飯店以 Mastercard 付款享 2 倍基本點數，須先登錄（2027/3/31（三）截止）
-
-12/20
-
-10/26 至 2027/3/31 直接向 Accor 訂房並完成澳洲參與飯店住宿，以 Mastercard 信用卡或簽帳卡付款可得 2 倍基本點數，無最低晚數與最低消費。須先登入 ALL 帳號，在活動頁點「Activate this offer」登錄。使用點數折抵的住宿不算。全體會員總上限 450 萬點，先搶先贏。suitesmile 按 Classic 基本點數估算，每 10 歐元一般加贈 25 點，ibis、ibis Styles、Mantra 與 Peppers 累點較少。參與飯店共 164 間，Sofitel 與 MGallery 不在內。
-
-來源：[suitesmile](https://suitesmile.com/blog/2026/12/19/accor-mastercard-promo-2x-points-australia-dec-2026/)
-
-### Chase Offers 新增萬豪 $50 禮卡與 Tinder、串流訂閱等定向優惠
-
-11/30 首報、12/20 後續
-
-travelonpoints 於 12/18 更新 Chase Offers，皆為定向優惠，須先按「+」加入卡片再用該卡付款。建議查看 Chase Marriott Bonvoy 卡：合資格消費累計 $500，達標後 8 至 12 週寄出 $50 萬豪促銷電子禮卡。Tinder 滿 $20 返 15%，上限 $50。訂閱優惠：DirecTV 前兩筆各滿 $100 各返 $50；Dish Network 滿 $85 返 $85；YouTube TV 定期訂閱滿 $44.99 返 $20。SimpliSafe 滿 $250 返 $250，建議查看 CSR。優惠與期限以帳戶為準。
-
-**11/30 首報**：Chase 旅遊類定向優惠：Emirates 5%、Chase Travel 返 $100、Hyatt 10% 等
-
-來源：[travelonpoints](https://travel-on-points.com/current-chase-offers-2/)、[awardwallet](https://awardwallet.com/news/chase-ultimate-rewards/chase-offers/)
-
 ## 計畫與卡片變動
+
+### IHG 與全日空的合作定於 2027/1/19 啟動
+
+12/27 後續・新
+
+全日空在平安夜發出更多合作資訊，日文版頁面寫明與 IHG 的合作於 2027/1/19 啟動，英文版頁面則未列出日期。各項待遇須先連結雙方帳戶才能享有，loyaltylobby 推測帳戶連結功能會從當天起開放。
+
+來源：[loyaltylobby](https://loyaltylobby.com/2026/12/26/ihg-ana-partnership-begins-on-january-19-2027/?omhide=true)
 
 ### ALL Accor 寄出 Personal Upgrade Offers，可用獎勵點數換會籍點數但未公布比率（12/31（四）截止）
 
-12/16 首報、12/26 後續・新
+12/16 首報、12/26 後續
 
 loyaltylobby 讀者收到 ALL Accor 的電子郵件，內容是可用獎勵點數升級會籍，但信中沒有寫明獎勵點數換會籍點數的比率，需要打電話給 Accor 詢問報價。作者認為這對接近 Platinum 或 Diamond 的會員可能划算，但希望 Accor 事先公布點數價格；也推測這可能是 Accor 測試什麼比率會讓會員願意兌換。作者打算致電詢問能否從 Platinum 升到 Diamond，以取得 Fairmont Gold lounge 的使用資格。
 
@@ -212,7 +250,7 @@ ALL Accor 官網已有 Keep Your Status 保級頁面，仍限選定會員使用�
 
 ### Alaska Atmos Rewards 部分航線查不到美國航空獎勵機位，英航仍看得到
 
-12/19 首報、12/22 後續、12/24 後續、12/26 後續・新
+12/19 首報、12/22 後續、12/24 後續、12/26 後續
 
 omaat 指出，Atmos Rewards 目前在部分航線看不到任何美國航空獎勵機位，不分艙等、直飛或轉機、提早一天或 11 個月前訂都一樣。例子是邁阿密或達拉斯飛紐約 LGA、JFK，但往返 EWR 仍可訂。美國航空自家 AAdvantage 與英航 Club 等夥伴計畫仍看得到。FlyerTalk 網友轉述 Alaska 內部人員說法，這是刻意封鎖，無法覆寫；下個月可能擴及 JFK 或 LGA 往返 CLT、DCA、ORD、LAX、PHX。原因被推測與額外互惠補償費用有關。這些說法尚未獲官方證實。
 
@@ -288,13 +326,11 @@ loyaltylobby 指出，法荷航來回航司附加費最高約 1,400 歐元，另
 
 ### Amex 商務白金卡與商務金卡 ChatGPT Business 抵用金須單筆購買至少 2 席
 
-11/26 首報、12/23 後續
+12/23 後續
 
 Amex 商務白金卡與商務金卡每曆年最高 $300 的 ChatGPT Business 抵用金，須先登錄，主卡或員工卡須在美國或美國屬地直接向 OpenAI 單筆購買至少 2 席。11/26 報導的單席 $25 全額抵銷做法不再適用，現有單席訂閱者也可能收不到。數位錢包或第三方付款可能不適用，入帳最長需 8 週。frequentmiler 推測 Amex 可能按兩席標準價格判斷，若是如此，用優惠碼或慰留價也可能領不到。
 
-**11/26 首報**：Amex 商務白金與金卡的 ChatGPT Business 抵用金，單一席位每月 $25 可全額抵銷
-
-來源：[frequentmiler](https://frequentmiler.com/amexs-chatgpt-benefit-now-requires-minimum-of-2-seats/)、[upgradedpoints](https://upgradedpoints.com/news/amex-updates-chatgpt-business-credit/)、[doctorofcredit](https://www.doctorofcredit.com/chatgpt-business-now-allows-one-seat-25-month-covered-by-amex-credit/)、[upgradedpoints](https://upgradedpoints.com/news/chatgpt-business-plan-covered-amex-statement-credits/)
+來源：[frequentmiler](https://frequentmiler.com/amexs-chatgpt-benefit-now-requires-minimum-of-2-seats/)、[upgradedpoints](https://upgradedpoints.com/news/amex-updates-chatgpt-business-credit/)
 
 ### 英航與中國南方航空合作生效，英中航線可互累哩程，另有貴賓室互惠
 
@@ -348,23 +384,19 @@ Smart Traveller app 可領 GHA Gold，效期至 2027/12/31，入口可能隨時�
 
 來源：[hfp](https://www.headforpoints.com/2026/12/20/miles-more-news-airbnb-ascott-premium-economy/)
 
-### 英航 Avios Balance Boost 悄悄調漲，英國會員每 Avios 成本升至 0.97 至 1.00 便士
-
-12/6 首報、12/20 後續
-
-英航 Balance Boost 英國會員每年前 30 萬 Avios 每點升至 0.97 至 1.00 便士。
-
-**12/20 後續**：英航 Avios Balance Boost 調漲，新加坡帳戶 3x 每點 1.258 美分（約 1.64 新加坡分），漲 4.8%
-
-新加坡帳戶以美元計價，英航已更新官網價目表，首度確認美元新價。12/1 起，前 30 萬 Avios（按日曆年累計）每點成本：1x 由 1.25 升至 1.286 美分（+2.9%），2x 由 1.22 升至 1.278 美分（+4.8%），3x 由 1.20 升至 1.258 美分（+4.8%）。超過 30 萬的部分不變，仍是 2.3 美分。mainlymiles 指出，Finnair 的 Avios 訂閱以英鎊付款每點約 1.62 新加坡分起，略低於 Balance Boost，但須綁 12 個月。
-
-來源：[mainlymiles](https://mainlymiles.com/2026/12/19/british-airways-devalues-avios-balance-boost-now-from-1-64-cents/)、[awardwallet](https://awardwallet.com/news/travel-news-roundup-december-5-2026/)、[hfp](https://www.headforpoints.com/2026/12/05/avios-balance-boost-devalued/)
-
 ## 獎勵機位與航線
+
+### 全日空 2028 年起陸續在 787 機隊提供免費 Starlink Wi-Fi
+
+12/27・新
+
+全日空 787 機隊 2028 年起陸續裝設免費 Starlink Wi-Fi。
+
+來源：[omaat](https://onemileatatime.com/news/all-nippon-airways-free-starlink-wi-fi/)
 
 ### 國泰香港往返台北、高雄等指定直飛航線，經濟艙及特選經濟艙最高回贈 30% 哩程，Standard Chartered Cathay Mastercard 最高 35%（12/31（四）截止）
 
-12/24 首報、12/26 後續・新
+12/24 首報、12/26 後續
 
 國泰指定直飛獎勵票最高回贈 30% 哩程，指定卡最高 35%。
 
@@ -374,7 +406,7 @@ Smart Traveller app 可領 GHA Gold，效期至 2027/12/31，入口可能隨時�
 
 ### 法航、荷航商務艙哩程票聯運西班牙等航點，所需點數可大幅降低
 
-12/26・新
+12/26
 
 Flying Blue 商務艙聯運可能更省，日曆 Flex 價未必最低。
 
@@ -408,7 +440,7 @@ Flying Blue 商務艙聯運可能更省，日曆 Flex 價未必最低。
 
 ### 卡達杜哈－香港增班
 
-12/26・新
+12/26
 
 杜哈－香港 2027/3/4 起由每週 14 班增至 16 班，6/15 起增至 21 班，新班次用 A350-900
 
@@ -416,7 +448,7 @@ Flying Blue 商務艙聯運可能更省，日曆 Flex 價未必最低。
 
 ### HK Express 石垣島減班
 
-12/26・新
+12/26
 
 香港－石垣島 2027/3/28 至 6/30 由每週 7 班減至 4 班（週二、四、六、日），A320neo
 
@@ -424,7 +456,7 @@ Flying Blue 商務艙聯運可能更省，日曆 Flex 價未必最低。
 
 ### HK Express 富國島減班
 
-12/26・新
+12/26
 
 香港－富國島北半球夏季班表自 2027/4/12 起由每週 14 班減至 11 班，其中一班改為週二、四、五、日飛航
 
@@ -432,7 +464,7 @@ Flying Blue 商務艙聯運可能更省，日曆 Flex 價未必最低。
 
 ### Beijing Capital Airlines 復航可倫坡
 
-12/26・新
+12/26
 
 北京大興－可倫坡 2027/1/16 起復航，每週 2 班（週四、六），A330-300
 
@@ -670,35 +702,19 @@ BR1251/1252 加開 9 班：2027/1/29、2027/1/30、2027/1/31、2027/2/2、2027/2
 
 來源：[aeroroutes](https://www.aeroroutes.com/eng/261221-casqcodeshare)
 
-### Vietravel Airlines 2027 年第 1 季新增兩條飛台定期航線
-
-12/20
-
-峴港－高雄 2027/2/3 起每週 3 班（週三、五、日）；河內－桃園 2027/1/25 起每日 1 班
-
-來源：[aeroroutes](https://www.aeroroutes.com/eng/261219-vu1q27tw)
-
-### 菲律賓航空新增馬尼拉－富國島季節航線
-
-12/20
-
-新航線，2027/3/30 至 2027/5/29 每週 3 班（週二、四、六），A321
-
-來源：[aeroroutes](https://www.aeroroutes.com/eng/261218-prns27pqc)
-
-### 四川航空成都天府－馬德里 2027 年 2 月加班
-
-12/20
-
-2027/2/15 至 2027/2/21 由每週 4 班增至每日，A330-300
-
-來源：[aeroroutes](https://www.aeroroutes.com/eng/261219-3ufeb27mad)
-
 ## 卡片速覽
+
+### Sapphire Reserve for Business
+
+12/27・新
+
+年費 $795，開卡後 6 個月內刷滿 $3 萬送 20 萬點；合資格社群媒體與搜尋引擎廣告消費每個持卡年度前 $100 萬享 3 倍點數，超出部分 1 倍。
+
+來源：[tpg](https://thepointsguy.com/credit-cards/brian-kelly-wallet-chase-sapphire-reserve-for-business-worth-it/)
 
 ### Amex Platinum Card
 
-12/26・新
+12/26
 
 年費 $895，6 個月刷 $12,000 最高拿 175,000 點（因人而異）；善用帳單回饋才划算。每半年最高 $300 的住宿抵用金須以此卡透過 Amex Travel 預付指定住宿，2027/1/1 起 Fine Hotels + Resorts 也須連住至少 2 晚。
 
@@ -768,49 +784,35 @@ Amex Gold 年費 $325，全球餐廳與美國超市 4 倍，每年消費上限�
 
 來源：[usccg](https://www.uscreditcardguide.com/citi-double-cash/)
 
-### Capital One Venture X vs Chase Sapphire Reserve
-
-12/20
-
-Venture X 年費 $395，開卡禮 75,000 Miles（3 個月消費 $4,000）；Sapphire Reserve 年費 $795，開卡禮 100,000 點（3 個月消費 $6,000）。作者認為 Venture X 年費較易回本，也建議搭配 Sapphire Preferred。
-
-來源：[omaat](https://onemileatatime.com/reviews/credit-cards/capital-one-venture-x-vs-chase-sapphire-reserve/)
-
-### Citi Strata Premier
-
-12/20
-
-年費 $95，不免首年。開卡禮 60,000 TYP（3 個月消費 $4,000），經 Rakuten 另加 $255；usccg 先前提醒，選賺 MR 可能顯示 $0，改選現金回饋或 Bilt 可查看加贈。餐飲、超市 3x，不收海外交易手續費。現持或曾持此卡者無法取得開卡禮。
-
-來源：[usccg](https://www.uscreditcardguide.com/citi-thankyou-premier/)
-
-### Chase Sapphire Reserve
-
-12/20
-
-年費 $795，$300 旅遊額度每個持卡週年重設，自動折抵、免登記，折抵部分不賺點數。2017/5/21 前開立的 Sapphire Reserve 帳戶按日曆年重設。作者認為是最容易用完的額度，實質讓自付年費少 $300。商務版同樣享有此額度。
-
-來源：[omaat](https://onemileatatime.com/reviews/credit-cards/chase/chase-sapphire-reserve-travel-credit/)
-
-### Citi Strata
-
-12/20
-
-無年費。開卡禮 20,000 TYP（3 個月消費 $1,000），經 Rakuten 最多再加 $255；選賺 MR 可能顯示 $0，改選現金回饋或 Bilt 可查看加贈。超市與加油 3x。有海外交易手續費，出國不宜刷。現持或曾持此卡者無法取得開卡禮。
-
-來源：[usccg](https://www.uscreditcardguide.com/citi-strata/)
-
 ## 評測與遊記
+
+### Hotel the Mitsui Hakone 評測：箱根山間的 Luxury Collection 溫泉度假飯店
+
+12/27・新
+
+來源：[tpg](https://thepointsguy.com/hotel/reviews/hotel-the-mitsui-hakone-luxury-collection/)
+
+### 羅馬 Monti 區 Hotel Urbana, a Tribute Portfolio Hotel 評測：19 世紀濕壁畫與陽台美景
+
+12/27・新
+
+來源：[tpg](https://thepointsguy.com/hotel/reviews/hotel-urbana-tribute-portfolio/)
+
+### 2011年5月 Asiana Airlines 頭等艙座位、商務艙餐飲：Boeing 747-400 Combi 首爾仁川飛東京成田
+
+12/27・新
+
+來源：[lalf](https://liveandletsfly.com/a-taste-of-history-dining-in-asiana-first-class-on-boeing-747-400-combi/)
 
 ### Amare Cancun Adults Only All-Inclusive Resort, Curio by Hilton（墨西哥坎昆）初體驗
 
-12/26・新
+12/26
 
 來源：[tpg](https://thepointsguy.com/hotel/reviews/amare-cancun-adults-only-all-inclusive/)
 
 ### Thompson Palm Springs（棕櫚泉市中心）評測：地點與餐廳出色，房間令人失望
 
-12/26・新
+12/26
 
 來源：[frequentmiler](https://frequentmiler.com/thompson-palm-springs-hyatt-fine-hotels-resorts-bottom-line-review/)
 
@@ -855,15 +857,3 @@ Venture X 年費 $395，開卡禮 75,000 Miles（3 個月消費 $4,000）；Sapp
 12/21
 
 來源：[tlfl](https://www.turningleftforless.com/hotel-review-kimpton-main-frankfurt/)
-
-### TAP Air Portugal A330neo 商務艙，里斯本飛巴西 Belo Horizonte
-
-12/20
-
-來源：[tlfl](https://www.turningleftforless.com/flight-review-tap-air-portugal-a330neo-business-class-to-brazil-for-80000-points/)
-
-### Grand Hyatt Indian Wells（加州印第安泉）Fine Hotels + Resorts 住宿評測
-
-12/20
-
-來源：[frequentmiler](https://frequentmiler.com/grand-hyatt-indian-wells-fine-hotels-resorts-bottom-line-review/)
