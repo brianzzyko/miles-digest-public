@@ -1,6 +1,6 @@
 ---
 title: "里程文摘"
-date: 2026-12-29T07:08:10+08:00
+date: 2026-12-29T20:25:01+08:00
 description: "ANA 日本國內線指定票價哩程加碼，第二階段頭等艙 Flex 累積率由 150% 升至 200%；68,000 美國 Amex MR 轉 ANA，可換越南航空舊金山直飛胡志明市商務艙單程"
 from: 2026-12-23
 to: 2026-12-29
@@ -32,14 +32,6 @@ Hyatt Leverage 重新上線需重新申請，10/27 至 12/30 訂房享雙倍基�
 
 來源：[loyaltylobby](https://loyaltylobby.com/2026/10/29/hyatt-leverage-relaunch-promo-double-points-for-stays-through-december-31-2026/?omhide=true)、[upgradedpoints](https://upgradedpoints.com/news/hyatt-leverage-new-platform/)
 
-### IHG 中東、非洲、印度、南亞新酒店提前 3 天預訂最高 75 折，會員再享 10% 折扣（12/30（三）截止）
-
-11/6
-
-IHG 中東、非洲、印度、南亞新酒店提前預訂最高 75 折，另有餐飲最高 7 折。
-
-來源：[travelideas](https://www.travelideas.tw/2024/01/ihg-dining-deals.html)
-
 ### 定向 Amex Offer：美加墨與加勒比海 Marriott 住宿消費 $450 返 $200，限收到通知的會員（12/30（三）截止）
 
 12/3
@@ -55,14 +47,6 @@ IHG 中東、非洲、印度、南亞新酒店提前預訂最高 75 折，另有
 Bilt 轉 World of Hyatt 2027 年起降為 4:3，Palladium 也不例外，12 月 31 日前仍是 1:1。
 
 來源：[loyaltylobby](https://loyaltylobby.com/2026/10/04/bilt-to-hyatt-conversions-devalued-by-25-from-january-1-2027/?omhide=true)、[uscc101](https://www.uscreditcards101.com/zh/cn/article/bilt-to-hyatt-down-to-4-3-2027/)
-
-### World of Hyatt 新酒店優惠改制，每晚 500 點換成基本點數雙倍（12/31（四））
-
-10/8
-
-Hyatt 10 月 1 日停發新酒店每晚 500 點，改為付現雙倍點數，房費逾 100 美元較划算。
-
-來源：[frequentmiler](https://frequentmiler.com/hyatt-ending-500-bonus-points-offer-at-new-properties-replacing-with-2x-points/)、[travelideas](https://www.travelideas.tw/2026/10/Hyatt-new-hotels-bonus-points.html)
 
 ### ASMALLWORLD Prestige 會籍 €4,750 附 30 萬 Miles&More 里程與多項飯店、租車等級（12/31（四）截止）
 
