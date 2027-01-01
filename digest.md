@@ -1,92 +1,44 @@
 ---
 title: "里程文摘"
-date: 2027-01-01T07:05:11+08:00
-description: "最近 7 天的點數與哩程消息"
-from: 2026-12-26
-to: 2027-01-01
+date: 2027-01-02T07:09:41+08:00
+description: "美國 Amex Platinum 的 FHR 訂房 1/1 起須訂至少 2 晚才能用抵用金；Marriott Bonvoy 滿 50、75 晚會員可選 2026 年度自選禮遇，逾期自動發升等券"
+from: 2026-12-27
+to: 2027-01-02
 ---
 
 ## 即將截止
 
-### Alaska Atmos 夥伴航空賺點 2027 年起調整，選票價制才享高艙等加碼（1/1（五））
+### 臺北車站智選假日酒店與里程家合作，每晚加 NT$66 得 5K IHG 定級積分（1/3（日）截止）
 
-10/2
+12/22
 
-Atmos 夥伴航空高艙等賺點加碼，須選票價制且非 027 票號，國際頭等最高 350%。
+臺北車站智選假日每晚加 NT$66 得 5,000 定級積分。
 
-來源：[loyaltylobby](https://loyaltylobby.com/2026/10/01/alaska-airlines-atmos-rewards-partner-miles-earnings-from-january-1-2027/?omhide=true)、[omaat](https://onemileatatime.com/news/atmos-rewards-improves-points-earning-first-business-class-partner-airlines/)
+來源：[travelideas](https://www.travelideas.tw/2026/12/IHG-North-Taiwan-Diamond-Taipei-Station-5K-Points.html)
 
-### Hilton for Business 費率住宿雙倍定級房晚，限中小企業成員，最多加 5 晚（1/1（五）截止）
+### ALL Accor 住宿轉 Asia Miles 加碼 50%，須先設為自動轉換（1/4（一）截止）
 
-11/6
+11/11
 
-Hilton for Business 雙倍房晚須為合格中小企業成員，加贈 5 晚按每人整檔累計。
+Accor 住宿設自動轉 Asia Miles 加碼 50%，1/4 前訂房、1/10 前入住。
 
-來源：[travelideas](https://www.travelideas.tw/2026/11/Hilton-for-Business-Double-Night-Credit.html)、[princeoftravel](https://princeoftravel.com/deals/hilton-for-business-offers-double-night-credits-up-to-5-bonus-nights/)
+來源：[loyaltylobby](https://loyaltylobby.com/2026/11/10/all-accor-cathay-pacific-asia-miles-50-bonus-november-1-january-10-2027/?omhide=true)
 
-### Wyndham Rewards 買點加碼 100%，限收到優惠會員，至少買 3,000 點（1/1（五）截止）
+### Marriott Homes & Villas 連住 2 晚滿 US$1,500 每次送 27,000 點，需登錄（1/4（一）截止）
 
-11/12
+11/13
 
-Wyndham 買點加碼限收到優惠者、不可併用，加拿大居民另付稅。
+Homes & Villas 27K 點每次住宿都給，可疊 Amex Offer 滿 US$1,000 回 US$350。
 
-來源：[loyaltylobby](https://loyaltylobby.com/2026/11/12/wyndham-rewards-buy-100-bonus-increased-limit-through-december-31-2026/?omhide=true)、[awardwallet](https://awardwallet.com/hotels/wyndham-rewards/buy-wyndham-points/)
+來源：[frequentmiler](https://frequentmiler.com/homes-and-villas-by-marriott-promo-earn-27k-bonus-points-on-2-night-stay/)、[loyaltylobby](https://loyaltylobby.com/2026/11/12/marriott-bonvoy-homes-villas-27000-bonus-points-for-a-stay-november-23-december-31-2027-book-by-january-3/?omhide=true)
 
-### PayRewards 刷卡付商業帳單收 2.9%，可加價買可轉點，Atmos Rewards 12/1 起支援（1/1（五）截止）
+### 國泰 Asia Miles 節慶夥伴消費與轉點加碼 10%，上限 3,000 里，信用卡不算，須先登錄（1/4（一）截止）
 
-11/21
+11/18
 
-PayRewards 刷卡付商業帳單收 2.9%，可加價買可轉點，作者不建議。
+國泰 Asia Miles 節慶活動，指定夥伴轉點與購物加碼 10%，須先登錄，至 2027/1/4。
 
-來源：[frequentmiler](https://frequentmiler.com/payrewards/)
-
-### Virgin Atlantic Flying Club 買點最高加碼 80%，上限重設可買滿 40 萬點（1/1（五）截止）
-
-11/25
-
-Virgin 買點最高加碼 80%，買滿 40 萬點的美國帳號每點約 1.39 美分。
-
-來源：[loyaltylobby](https://loyaltylobby.com/2026/11/24/virgin-atlantic-buy-miles-up-to-80-bonus-through-december-31-2026/?omhide=true)、[omaat](https://onemileatatime.com/deals/buy-virgin-atlantic-flying-club-points/)
-
-### Hilton Honors 買點最高加碼 120%，至少買 5,000 點，幅度依帳號而異（1/1（五）截止）
-
-12/4
-
-台北時間 1/1 12:59 截止。milelion：Hilton 買點 120% 加碼至新加坡時間 2027/1/1 中午，每點約 0.45 美分。
-
-來源：[milelion](https://milelion.com/2026/12/03/hilton-honors-selling-points-with-largest-ever-120-bonus/)、[awardwallet](https://awardwallet.com/hotels/hilton-honors/buy-hilton-points/)
-
-### United 新一批 Mile Play 定向活動，辦聯名卡與綁定 Lyft 等任務，一例最高可賺 26,000 哩（1/1（五）截止）
-
-12/10
-
-United Mile Play 定向非飛行任務，辦聯名卡與綁 Lyft 等，一例最高 26,000 哩。
-
-來源：[travelonpoints](https://travel-on-points.com/united-mile-play-offers-3/)、[awardwallet](https://awardwallet.com/news/united-mileageplus/mile-play-promotion/)
-
-### Marriott 綁定 Uber 帳號得 1,000 點，不需登錄或搭乘（1/1（五）截止）
-
-12/11
-
-Marriott 綁定 Uber 帳號得 1,000 點，12/31 前完成，另可抽 300 萬點。
-
-來源：[frequentmiler](https://frequentmiler.com/earn-1000-marriott-bonvoy-points-when-linking-uber-account/)、[awardwallet](https://awardwallet.com/news/marriott-bonvoy/uber-partnership/)
-
-### 美國 Amex Membership Rewards 轉 Hilton Honors 加碼 30%，1,000 點變 2,600 點（1/1（五）截止）
-
-12/15
-
-美國 Amex MR 轉 Hilton 加碼 30%，多數作者不建議轉點。
-
-來源：[doctorofcredit](https://www.doctorofcredit.com/american-express-transfer-bonus-30-to-hilton-honors-12-6-7/)、[loyaltylobby](https://loyaltylobby.com/2026/12/14/amex-mr-us-to-hilton-honors-30-conversion-bonus-december-14-31-2026/?omhide=true)
-
-### Rove 轉日航 Mileage Bank 加碼 50% 至 65%（1/1（五）截止）
-
-12/26
-
-台北時間 1/1 12:59 截止。Rove 轉日航最高 65% 加碼延長，新戶轉點後 24 小時內可兌票。
-
-來源：[vftw](https://viewfromthewing.com/japan-airlines-business-class-to-tokyo-for-36700-rove-miles-transfer-bonus-extended-through-new-years-eve/)
+來源：[loyaltylobby](https://loyaltylobby.com/2026/11/17/cathay-pacific-asia-miles-festive-10-bonus-on-travel-shopping-partner-transfers-through-january-4-2027/?omhide=true)、[travelideas](https://www.travelideas.tw/2026/11/cathaypacific-year-end-bonus-miles.html)
 
 ### 國泰 Asia Miles 夥伴航空獎勵機票最多漲 20%，Companion Ticket Awards 取消（1/4（一）截止）
 
@@ -98,9 +50,27 @@ Marriott 綁定 Uber 帳號得 1,000 點，12/31 前完成，另可抽 300 萬�
 
 ## 轉點與促銷
 
+### Miles & More 推 2027 年首檔買哩程促銷，組合加贈 60% 哩程（1/31（日）截止）
+
+1/2・新
+
+1/1 起全體會員買組合加贈 60%，台北時間 2/1 06:59 截止。24 萬哩售 2,650 歐元（每哩約 1.1 歐分）、2,370 英鎊或 3,160 美元。M 以上附漢莎商務艙貴賓室券（限一人一次、效期 12 個月，次月 7 日前發），L、XL 另含會籍點數。每筆限一組，不可退款，哩程 5 個工作天內入帳。條款列每年上限 30 萬哩，loyaltylobby 內文則寫 25 萬哩、不含加贈。
+
+來源：[loyaltylobby](https://loyaltylobby.com/2027/01/01/lufthansa-milesmore-buy-miles-at-60-bonus-sale-until-january-31-2027/?omhide=true)
+
+### Vacations by Marriott 1 月新訂套裝送 20,000 點，最低連住晚數說法不一（1/31（日）截止）
+
+12/17 首報、1/2 後續・新
+
+1/1 至 1/31 新訂、1/1 至 5/31 旅行，會員免登錄，10 房以上團體不適用。frequentmiler 寫至少連住 4 晚；awardwallet 內文寫 5 晚、條款寫至少連住 3 晚，頁首卻標示活動已結束，訂前請以活動頁條款為準。
+
+**12/17 首報**：Vacations by Marriott 套裝行程住滿 4 晚送 20,000 點，須含機票或租車
+
+來源：[frequentmiler](https://frequentmiler.com/vacations-by-marriott-bonvoy-promo-earn-20k-bonus-points-on-4-night-packages/)、[awardwallet](https://awardwallet.com/news/marriott-bonvoy/marriott-vacations-promotion/)、[upgradedpoints](https://upgradedpoints.com/news/vacations-by-marriott-bonus/)
+
 ### GHA DISCOVERY 每次連住至少 2 晚，第 2 至 4 次入住合計最高加贈 D$150（3/31（三）截止）
 
-1/1・新
+1/1
 
 先登錄（1/1 至 3/31 23:59 CET），再經 GHA 或品牌官網、App 新訂合資格房價。依飯店當地時間，1/1 至 3/31 訂房，6/30 前退房。每次至少連住 2 晚，首次不送，第 2 至 4 次依序送 D$25、D$50、D$75。OTA、旅行社、禮券不算；同單多房算一次，同館退房當天再入住不符。贈額發放後 6 個月到期，不可換現，除另有說明不得併用。
 
@@ -196,9 +166,61 @@ travelideas 指班夫連住 2 晚起每晚 US$50，餘額不自動跨日，與�
 
 ## 計畫與卡片變動
 
+### Accor 要求大量 ALL 會員改密碼，隨後帳號疑遭停用
+
+12/30 首報、1/2 後續・新
+
+loyaltylobby 指出，Accor 寄信要求數千名 ALL 會員更新密碼，之後停用帳號，並要求以電子郵件寄送身分證件與地址證明到不安全的信箱。凍結期間無法新增訂房、累積或使用點數，也享不到貴賓室、升等、早餐等會籍待遇。一名讀者改完密碼仍被停權，依自動回覆補寄改密碼確認與證件後還在等候，期間無法用點數付房費，入住下一間飯店時被告知沒有待遇；他指出條款只提到停權時不能用點數，沒提到停止會籍待遇。該站批評此作法有身分盜用風險。近期有住宿的會員宜留意帳號狀態。
+
+**1/2 後續**：Accor 確認部分訂房個資外洩，含姓名、地址與 ALL 會員號
+
+Accor 通知部分 ALL 會員，2026/12/28 至 12/29 有人未經授權存取少量飯店訂房，官方已停用遭利用的服務、修補漏洞並通報主管機關。受影響資料可能包括姓名、電子郵件、地址、電話、ALL 會員號與等級、住宿明細、交易金額、卡別、遮蔽卡號及 IP 位址，不含密碼。慎防冒充飯店或 Accor 的付款詐騙，即使對方說得出訂房資訊，也要透過飯店官網的聯絡方式查證。loyaltylobby 認為，這就是先前強制改密碼、停用帳號的原因。
+
+來源：[loyaltylobby](https://loyaltylobby.com/2027/01/01/huge-accor-hack-december-28-29-2026/?omhide=true)、[loyaltylobby](https://loyaltylobby.com/2026/12/29/accor-hacked-or-it-in-chaos-all-members-requested-to-change-password-then-accounts-suspended/?omhide=true)
+
+### Atmos Rewards 開放三選一累點：按飛行距離、票價或航段數
+
+1/2・新
+
+1/1 起付費票每哩 1 點、每 US$1（不含稅費）5 點或每段 500 點。獎勵票只賺會籍點，票價制每兌 20 點得 1 點。未選者於 2026 年底前入會按距離，之後按票價；每曆年可改一次。距離制取消艙等加碼及每段最低 500 點。票價制向美航以外夥伴直訂按哩數計：商務或頭等國際線 250%、國內線 150%，豪經 100%、經濟 50%、折扣經濟 25%。
+
+來源：[omaat](https://onemileatatime.com/guides/atmos-rewards-choose-how-earn-points/)
+
+### 美國 Amex Platinum 的 FHR 訂房 1/1 起須訂至少 2 晚才能用抵用金
+
+1/2・新
+
+美國 Amex Platinum 的 US$600 FHR/THC 抵用金（每半年 US$300）改名 Lodging Credit，並納入 Airbnb Luxe。2027/1/1 起 FHR 須訂至少 2 晚才能觸發（過去 1 晚），THC 原本就須 2 晚。另增 US$250 Airbnb Experiences 抵用金，限 Airbnb 體驗活動、不能抵住宿，且須同一日曆年訂過預付的 Airbnb Luxe 住宿才能用。
+
+來源：[usccg](https://www.uscreditcardguide.com/fhrbaoxiaojijiangegaiyaoqiuzhishaoliangwanxinzengairbnb-luxebaoxiaoxiaodaoxiaoxi/)、[vftw](https://viewfromthewing.com/amex-platinum-review-why-im-keeping-a-card-with-an-895-annual-fee-even-though-the-lounges-are-mid/)
+
+### Marriott Bonvoy 滿 50、75 晚會員可選 2026 年度自選禮遇，逾期自動發升等券（2/2（二））
+
+1/2・新
+
+2026 年滿 50、75 會籍房晚可各選一項，台北時間 2/2 12:59（美東 2/1 23:59）截止，送出不可改。逾期每個未選門檻發 5 張升等券。50 晚可選 5 張升等券（不保證升等）、5 晚會籍房晚（計入 2026 年）、床墊折 US$1,000、贈他人 Silver Elite 或捐 US$100。75 晚可選最高 40,000 點免費住宿券，可補 15,000 點。兩種券均於 12/31 到期，升等須在此前住完。
+
+來源：[princeoftravel](https://princeoftravel.com/news/marriott-bonvoy-choice-benefits/)
+
+### World of Hyatt 里程碑獎勵由 20 晚降至 10 晚起，Globalist 兌換房免費停車改為自選、既有會員有過渡期
+
+1/2・新
+
+1/1 起首個門檻也可用 2 萬基本點（原 3.5 萬點，現消費 US$4,000）達成。可選 1 會籍房晚、US$25 FIND 體驗金或 US$30 Inclusive Collection 水療金。年上限 14→15 次，90 天內選，新獎勵效期 365 天。70 晚起只計房晚。60 至 90 晚每 10 晚可選停車券（付費或兌換住宿一次，最多 7 晚）。2026 年底已享者保留至會籍到期，最晚 2028/2/29。
+
+來源：[princeoftravel](https://princeoftravel.com/guides/world-of-hyatt-milestone-rewards/)
+
+### Chase Pay Yourself Back 第一季：Sapphire Reserve 餐飲回歸，超市降至每點 1.1 美分，移除倉儲量販店與百貨（3/31（三）截止）
+
+1/2・新
+
+至 3/31，每點折抵美分：Sapphire Reserve、J.P. Morgan Reserve 餐飲、加油、水電、健身、指定度假屋 1.1，超市（不含 Target、Walmart）1.15→1.1，年費 1.25、指定慈善捐款 1.5。Preferred 年費 1.1、慈善 1.25、健身 1.05；Reserve 商務卡及 Ink 慈善 1.25。
+
+來源：[awardwallet](https://awardwallet.com/credit-cards/chase-ultimate-rewards/chase-pay-yourself-back/)、[upgradedpoints](https://upgradedpoints.com/news/chase-pay-yourself-back-changes/)、[doctorofcredit](https://www.doctorofcredit.com/chase-sapphire-reserve-1-10-pay-yourself-back-categories-grocery-dining-gas-more-q1-2027/)
+
 ### Hilton Honors 2026 年累積 60 個合資格房晚可贈 Gold 會籍，滿 100 晚再贈 Diamond（1/31（日）截止）
 
-1/1・新
+1/1
 
 2026 年累積 60 個合資格房晚可贈 Gold 一份，滿 100 晚再贈 Diamond 一份，可贈同一人或不同人。滾存房晚不算，同晚多房只計 1 晚。受贈者須在 1/31 前登入自己的帳號輸入兌換碼，可考慮入住前再套用。會籍自套用日起 365 天有效，先領 Gold 再升 Diamond 則重新起算。送出後當年不能撤回或改送他人。沒收到兌換碼可寄信至 diamond@hilton.com。
 
@@ -222,15 +244,7 @@ travelideas 指班夫連住 2 晚起每晚 US$50，餘額不自動跨日，與�
 
 來源：[travelideas](https://www.travelideas.tw/2026/12/starlux-kaohsiung-galactic-lounge-2027-cosmile-access.html)、[omaat](https://onemileatatime.com/news/starlux-airlines-lounges-kaohsiung-taichung/)
 
-### Accor 要求大量 ALL 會員改密碼，隨後帳號疑遭停用
-
-12/30
-
-loyaltylobby 指出，Accor 寄信要求數千名 ALL 會員更新密碼，之後停用帳號，並要求以電子郵件寄送身分證件與地址證明到不安全的信箱。凍結期間無法新增訂房、累積或使用點數，也享不到貴賓室、升等、早餐等會籍待遇。一名讀者改完密碼仍被停權，依自動回覆補寄改密碼確認與證件後還在等候，期間無法用點數付房費，入住下一間飯店時被告知沒有待遇；他指出條款只提到停權時不能用點數，沒提到停止會籍待遇。該站批評此作法有身分盜用風險。近期有住宿的會員宜留意帳號狀態。
-
-來源：[loyaltylobby](https://loyaltylobby.com/2026/12/29/accor-hacked-or-it-in-chaos-all-members-requested-to-change-password-then-accounts-suspended/?omhide=true)
-
-### 國泰 2027/1/1 起燃油附加費再降約 18%，Asia Miles 兌換票也適用（2027/1/1（五）生效）
+### 國泰 2027/1/1 起燃油附加費再降約 18%，Asia Miles 兌換票也適用（2027/1/1（五）已生效）
 
 12/24 首報、12/29 後續
 
@@ -266,19 +280,33 @@ loyaltylobby 指出，Accor 寄信要求數千名 ALL 會員更新密碼，之�
 
 來源：[hfp](https://www.headforpoints.com/2026/12/27/5-free-elite-night-credits-in-ihg-one-rewards-from-ana/)、[loyaltylobby](https://loyaltylobby.com/2026/12/26/ihg-ana-partnership-begins-on-january-19-2027/?omhide=true)
 
-### Alaska Atmos Rewards 部分航線查不到美國航空獎勵機位，英航仍看得到
+## 其他值得一讀
 
-12/19 首報、12/26 後續
+### 用 Alaska 點數換星宇機票，部分會員意外入帳可兌換哩程
 
-omaat 指出，Atmos Rewards 目前在部分航線看不到任何美國航空獎勵機位，不分艙等、直飛或轉機、提早一天或 11 個月前訂都一樣。例子是邁阿密或達拉斯飛紐約 LGA、JFK，但往返 EWR 仍可訂。美國航空自家 AAdvantage 與英航 Club 等夥伴計畫仍看得到。FlyerTalk 網友轉述 Alaska 內部人員說法，這是刻意封鎖，無法覆寫；下個月可能擴及 JFK 或 LGA 往返 CLT、DCA、ORD、LAX、PHX。原因被推測與額外互惠補償費用有關。這些說法尚未獲官方證實。
+1/2・新
 
-**12/26 後續**：Alaska 查不到的部分美國航空航段，換成轉機行程仍可用點數兌換
+Alaska 點數換星宇機票，有人意外拿到哩程，但可能漏記會籍點數。
 
-vftw 12/22 在 Alaska 官網查 2027/2/3 單人經濟艙，發現直飛被封鎖的部分航段，併入其他起點的轉機行程仍訂得到。例如達拉斯經芝加哥飛紐華克要 17,500 點加 26 美元，包含原本單程 4,500 點起的芝加哥－紐華克航段。休士頓經達拉斯飛紐約 LGA 也有 5 個達拉斯－LGA 航班可接，同樣是 17,500 點，高於該直飛航段原本的 7,500 點起。
-
-來源：[vftw](https://viewfromthewing.com/alaska-airlines-refuses-to-let-you-use-points-on-11-american-airlines-routes-even-when-award-seats-are-available/)、[omaat](https://onemileatatime.com/news/alaska-atmos-rewards-blocks-american-award-seats/)
+來源：[vftw](https://viewfromthewing.com/alaska-airlines-flyers-are-earning-miles-on-tickets-booked-with-points-because-the-airline-thinks-they-paid-cash/)
 
 ## 獎勵機位與航線
+
+### 法航荷航 1 月 Promo Rewards：歐洲往返北京、大阪商務艙單程 63,750 哩起（1/31（日）截止）
+
+1/2・新
+
+Flying Blue 北京、大阪往返歐洲商務艙 63,750 哩起。
+
+來源：[omaat](https://onemileatatime.com/deals/flying-blue-promo-rewards/)、[pointstalent](https://www.pointstalent.com/2027/01/01/flying-blue-promo-rewards-2027-01.html)、[suitesmile](https://suitesmile.com/blog/2027/01/01/flying-blue-promo-rewards-jan-2027/)、[travelonpoints](https://travel-on-points.com/flying-blue-promo-awards/)
+
+### 北美往返北京可經華沙轉機，Aeroplan 兌換商務艙單程 102.5K 點
+
+1/2・新
+
+Aeroplan 北美經華沙往返北京商務艙單程 102,500 點。
+
+來源：[pointstalent](https://www.pointstalent.com/2026/12/31/lo-ca-warsaw-china-us-europe-business-award-2026-12.html)
 
 ### 68,000 美國 Amex MR 轉 ANA，可換越南航空舊金山直飛胡志明市商務艙單程
 
@@ -304,19 +332,35 @@ vftw 12/22 在 Alaska 官網查 2027/2/3 單人經濟艙，發現直飛被封鎖
 
 來源：[omaat](https://onemileatatime.com/news/all-nippon-airways-free-starlink-wi-fi/)
 
-### 法航、荷航商務艙哩程票聯運西班牙等航點，所需點數可大幅降低
-
-12/26
-
-Flying Blue 商務艙聯運可能更省，日曆 Flex 價未必最低。
-
-來源：[pointstalent](https://www.pointstalent.com/2026/12/25/af-kl-flying-blue-business-award-connection-2026-12.html)
-
 ## 航訊
+
+### 大韓首爾－伊斯坦堡增班
+
+1/2・新
+
+首爾仁川－伊斯坦堡 4/17 至 5/29、9/4 至 10/30 週六加開，增至每週 8 班，機型 787-9/-10
+
+來源：[aeroroutes](https://www.aeroroutes.com/eng/270101-kens27ist)
+
+### 泰航 777-200ER 延用至 1 月中
+
+1/2・新
+
+777-200ER 飛曼谷往返成都天府 1/3、伊斯蘭瑪巴德 1/4、峇里島 1/5、孟買 1/6、清奈 1/11 至 1/14（清奈出發為隔日）
+
+來源：[aeroroutes](https://www.aeroroutes.com/eng/261231-tgjan27777)
+
+### Etihad 阿布達比－台北減班
+
+1/2・新
+
+阿布達比－台北 3/28 至 6/15 由每週 7 班減為 5 班（台北出發週一、二、三、五、六）；3/28 至 8/31 全用 787-9
+
+來源：[aeroroutes](https://www.aeroroutes.com/eng/270101-eyns27tpe)
 
 ### Air Premia 首爾－塔什干新航線
 
-1/1・新
+1/1
 
 Air Premia 首爾仁川－塔什干新航線，3/31 起每週三、四、六、日飛，787-9，待政府核准
 
@@ -324,7 +368,7 @@ Air Premia 首爾仁川－塔什干新航線，3/31 起每週三、四、六、�
 
 ### 泰航 777-200ER 定期服務延長一天，元旦飛台北
 
-1/1・新
+1/1
 
 泰航曼谷－台北桃園 TG632/633 排定 1/1 由 777-200ER 執飛。aeroroutes 發稿時，泰航尚無後續 777-200ER 定期航班安排，仍可能臨時換機
 
@@ -482,38 +526,6 @@ Kenya Airways 奈洛比－曼谷－廣州 2027/3/28 起由每週 4 班增至 7 �
 
 來源：[aeroroutes](https://www.aeroroutes.com/eng/261227-tw1q27cai)
 
-### 卡達杜哈－香港增班
-
-12/26
-
-杜哈－香港 2027/3/4 起由每週 14 班增至 16 班，6/15 起增至 21 班，新班次用 A350-900
-
-來源：[aeroroutes](https://www.aeroroutes.com/eng/261225-qr1h27hkg)
-
-### HK Express 石垣島減班
-
-12/26
-
-香港－石垣島 2027/3/28 至 6/30 由每週 7 班減至 4 班（週二、四、六、日），A320neo
-
-來源：[aeroroutes](https://www.aeroroutes.com/eng/261225-uo2q27isg)
-
-### HK Express 富國島減班
-
-12/26
-
-香港－富國島北半球夏季班表自 2027/4/12 起由每週 14 班減至 11 班，其中一班改為週二、四、五、日飛航
-
-來源：[aeroroutes](https://www.aeroroutes.com/eng/261225-uons27pqc)
-
-### Beijing Capital Airlines 復航可倫坡
-
-12/26
-
-北京大興－可倫坡 2027/1/16 起復航，每週 2 班（週四、六），A330-300
-
-來源：[aeroroutes](https://www.aeroroutes.com/eng/261224-jd1q27cmb)
-
 ## 卡片速覽
 
 ### Chase Aeroplan
@@ -540,31 +552,29 @@ Kenya Airways 奈洛比－曼谷－廣州 2027/3/28 起由每週 4 班增至 7 �
 
 來源：[tpg](https://thepointsguy.com/credit-cards/brian-kelly-wallet-chase-sapphire-reserve-for-business-worth-it/)
 
-### Amex Platinum Card
-
-12/26
-
-年費 $895，6 個月刷 $12,000 最高拿 175,000 點（因人而異）；善用帳單回饋才划算。每半年最高 $300 的住宿抵用金須以此卡透過 Amex Travel 預付指定住宿，2027/1/1 起 Fine Hotels + Resorts 也須連住至少 2 晚。
-
-來源：[travelonpoints](https://travel-on-points.com/american-express-platinum-card-review/)
-
 ## 評測與遊記
+
+### Virgin Atlantic A330neo Upper Class Retreat Suite 評測：倫敦 Heathrow 飛紐約 JFK
+
+1/2・新
+
+來源：[tlfl](https://www.turningleftforless.com/review-virgin-atlantic-a330neo-upper-class-retreat-suite-london-to-new-york-jfk/)
 
 ### Upgraded Points 團隊 2026 年最佳兌換：摩洛哥 Fes 升等套房到臨時救急機票
 
-1/1・新
+1/1
 
 來源：[upgradedpoints](https://upgradedpoints.com/news/upgraded-points-team-best-award-redemptions-2026/)
 
 ### 2026 年十大最愛航班：Emirates A380 頭等艙孟買至杜拜航班奪冠
 
-1/1・新
+1/1
 
 來源：[lalf](https://liveandletsfly.com/top-10-flights-2026/)
 
 ### 2026 年十大飯店住宿盤點：Park Hyatt Vienna 奪冠
 
-1/1・新
+1/1
 
 來源：[lalf](https://liveandletsfly.com/top-10-hotel-stays-2026/)
 
@@ -675,15 +685,3 @@ Kenya Airways 奈洛比－曼谷－廣州 2027/3/28 起由每週 4 班增至 7 �
 12/27
 
 來源：[lalf](https://liveandletsfly.com/a-taste-of-history-dining-in-asiana-first-class-on-boeing-747-400-combi/)
-
-### Amare Cancun Adults Only All-Inclusive Resort, Curio by Hilton（墨西哥坎昆）初體驗
-
-12/26
-
-來源：[tpg](https://thepointsguy.com/hotel/reviews/amare-cancun-adults-only-all-inclusive/)
-
-### Thompson Palm Springs（棕櫚泉市中心）評測：地點與餐廳出色，房間令人失望
-
-12/26
-
-來源：[frequentmiler](https://frequentmiler.com/thompson-palm-springs-hyatt-fine-hotels-resorts-bottom-line-review/)
